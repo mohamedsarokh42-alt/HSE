@@ -2,351 +2,351 @@
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Safety Cairo 3A</title><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0B2545">
 <style>
-:root{--navy:#0B2545;--navy2:#12335e;--green:#2E9E5B;--orange:#F28C28;--red:#D64545;--bg:#F3F7F4;--card:#fff;--line:#dfe6ea;--mut:#5A6B7B;--side:220px}
-*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--navy);font-size:14.5px;display:flex;min-height:100vh}
-aside{width:var(--side);background:var(--navy);color:#fff;display:flex;flex-direction:column;position:fixed;top:0;bottom:0;right:0;z-index:40;transition:.25s;box-shadow:-2px 0 10px #0002}
-.brand{padding:14px 16px;font-size:17px;font-weight:bold;border-bottom:1px solid #ffffff1a;display:flex;align-items:center;justify-content:space-between}
-nav{flex:1;overflow-y:auto;padding:8px 0;display:flex;flex-direction:column;gap:2px}
-nav button{background:none;border:0;color:#cfe0f3;padding:10px 16px;font:inherit;cursor:pointer;text-align:right;border-right:4px solid transparent;display:flex;align-items:center;gap:8px;transition:.15s}
-nav button:hover{background:#ffffff0d;color:#fff}
-nav button.on{color:#fff;border-right-color:var(--orange);background:var(--navy2);font-weight:bold}
-.shell{flex:1;margin-right:var(--side);display:flex;flex-direction:column;min-width:0}
-header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 2px 8px #0001}
-.top{background:var(--navy2);color:#fff;display:flex;gap:10px;align-items:center;padding:8px 14px;font-size:13px}
-.top .sp{flex:1}.mbtn{display:none;background:none;border:0;color:#fff;font-size:20px;cursor:pointer;padding:0 4px}
+:root{--navy:#0B2545;--green:#2E9E5B;--orange:#F28C28;--red:#D64545;--bg:#F3F7F4;--card:#fff;--line:#dfe6ea;--mut:#5A6B7B}
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--navy);font-size:15px}
+header{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;box-shadow:0 2px 8px #0003}
+.top{display:flex;gap:12px;align-items:center;padding:8px 14px;font-size:14px}.top b{font-size:17px;flex:1}.top span{opacity:.8;font-size:12px}
 .bar{background:#fff;color:var(--navy);padding:8px 14px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;border-bottom:3px solid var(--orange)}
 .bar label{font-weight:bold;font-size:13px}.bar.flash{animation:fl .6s 2}@keyframes fl{50%{background:#ffe8c7}}
-select,input,textarea{font:inherit;font-size:15px;padding:6px 9px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--navy);max-width:100%}
-textarea{width:100%;min-height:68px}
-main{max-width:1200px;width:100%;margin:0 auto;padding:14px}
-h2{margin:6px 0 12px;font-size:18px}.row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px;align-items:center}
-.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:10px;margin-bottom:14px}
-.tile{background:var(--card);border-radius:12px;padding:12px;border:1px solid var(--line);transition:.15s}
-.tile.clk{cursor:pointer}.tile.clk:hover{border-color:var(--orange);transform:translateY(-2px);box-shadow:0 4px 12px #0001}
-.tile b{display:block;font-size:23px;margin-top:2px}.tile small{color:var(--mut);font-size:12px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px;margin-bottom:10px}
-.ct{font-weight:bold;font-size:15.5px}.chips{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+select,input,textarea{font:inherit;font-size:16px;padding:7px 9px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--navy);max-width:100%}
+textarea{width:100%;min-height:70px}
+nav{display:flex;overflow-x:auto;background:#12335e}nav button{flex:none;background:none;border:0;color:#cfe0f3;padding:10px 14px;font:inherit;cursor:pointer;border-bottom:3px solid transparent}
+nav button.on{color:#fff;border-bottom-color:var(--orange);background:#0B2545}
+main{max-width:1100px;margin:0 auto;padding:14px}
+h2{margin:6px 0 12px;font-size:19px}.row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px;align-items:center}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.tile{background:var(--card);border-radius:12px;padding:12px;border:1px solid var(--line)}.tile b{display:block;font-size:24px}.tile small{color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:10px}
+.ct{font-weight:bold;font-size:16px}.chips{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
 .chip{background:#eaf1f8;border-radius:20px;padding:2px 10px;font-size:12px}.chip.p{background:#fff3e0;color:#8a4b00}
-.bd{border-radius:20px;padding:2px 10px;font-size:12px;color:#fff;display:inline-block}.g{background:var(--green)}.a{background:var(--orange)}.r{background:var(--red)}.n{background:#8896a5}.y{background:#d4a017}
-.meta{font-size:13px;color:#33475b;display:grid;gap:3px}.act{margin-top:8px;display:flex;gap:6px;flex-wrap:wrap}
-.btn{border:0;border-radius:9px;padding:7px 13px;font:inherit;cursor:pointer;background:#e4ebf2;color:var(--navy)}.btn.p{background:var(--green);color:#fff}.btn.o{background:var(--orange);color:#fff}.btn.d{background:#fde4e4;color:var(--red)}.btn.s{padding:4px 9px;font-size:12.5px}
-table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;font-size:13px}th,td{padding:7px;border-bottom:1px solid var(--line);text-align:start}th{background:#eef2f7}tr.k{cursor:pointer}tr.k:hover{background:#f6faf7}
-.wrap{overflow-x:auto}.empty{padding:24px;text-align:center;color:var(--mut)}
-.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;margin-bottom:14px}
-.cbox{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}
-.cbox h3{margin:0 0 10px;font-size:15px;color:var(--navy)}
-.bbar{display:flex;align-items:center;gap:8px;margin-bottom:8px;cursor:pointer;padding:3px;border-radius:6px}.bbar:hover{background:#f4f8fb}
-.bbar span{width:115px;font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.btrack{flex:1;background:#eef2f7;height:16px;border-radius:8px;overflow:hidden}
-.bfill{height:100%;border-radius:8px;transition:.4s}.bval{width:48px;text-align:left;font-weight:bold;font-size:12.5px}
-.donut-wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
-.donut{width:120px;height:120px;border-radius:50%;position:relative;flex:none}
-.donut::after{content:'';position:absolute;inset:24px;background:#fff;border-radius:50%}
-.leg{display:grid;gap:6px;font-size:12.5px}.leg div{display:flex;align-items:center;gap:6px;cursor:pointer}.leg i{width:12px;height:12px;border-radius:3px;display:inline-block}
-.fmap{display:grid;grid-template-columns:repeat(auto-fill,minmax(105px,1fr));gap:8px;margin-top:10px}
-.fcell{border:2px solid var(--line);border-radius:10px;padding:10px 6px;text-align:center;cursor:pointer;background:#fff;transition:.15s}
-.fcell:hover{transform:scale(1.03)}.fcell.ok{border-color:var(--green);background:#f0faf4}.fcell.warn{border-color:var(--orange);background:#fff9f0}.fcell.bad{border-color:var(--red);background:#fff2f2}
-.fcell b{display:block;font-size:15px}.fcell small{font-size:11px;color:var(--mut)}
-#modal{position:fixed;inset:0;background:#0007;display:none;align-items:flex-start;justify-content:center;overflow:auto;z-index:60;padding:20px 10px}
-#modal .box{background:#fff;border-radius:14px;max-width:680px;width:100%;padding:16px}#modal.on{display:flex}
+.bd{border-radius:20px;padding:2px 10px;font-size:12px;color:#fff}.g{background:var(--green)}.a{background:var(--orange)}.r{background:var(--red)}.n{background:#8896a5}
+.meta{font-size:13px;color:#33475b;display:grid;gap:2px}.act{margin-top:8px;display:flex;gap:6px;flex-wrap:wrap}
+.btn{border:0;border-radius:9px;padding:8px 14px;font:inherit;cursor:pointer;background:#e4ebf2;color:var(--navy)}.btn.p{background:var(--green);color:#fff}.btn.o{background:var(--orange);color:#fff}.btn.d{background:#fde4e4;color:var(--red)}.btn.s{padding:4px 9px;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;font-size:13.5px}th,td{padding:7px;border-bottom:1px solid var(--line);text-align:start}th{background:#eef2f7}tr.k{cursor:pointer}tr.k:hover{background:#f6faf7}
+.wrap{overflow-x:auto}.empty{padding:26px;text-align:center;color:var(--mut)}
+#modal{position:fixed;inset:0;background:#0007;display:none;align-items:flex-start;justify-content:center;overflow:auto;z-index:50;padding:20px 10px}
+#modal .box{background:#fff;border-radius:14px;max-width:640px;width:100%;padding:16px}#modal.on{display:flex}
 .banner{background:#fff3e0;border:1px dashed var(--orange);border-radius:10px;padding:8px 10px;margin-bottom:10px;font-size:13px}
-.alert-bar{background:#fde4e4;border:1px solid var(--red);color:#8a1f1f;border-radius:10px;padding:10px 12px;margin-bottom:12px;font-size:13px}
-.f{margin-bottom:10px}.f label{display:block;font-size:12.5px;margin-bottom:3px;color:var(--mut);font-weight:bold}.f input,.f select{width:100%}.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}
-.chkgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:6px;background:#f8fafc;padding:8px;border-radius:8px;border:1px solid var(--line)}
-.chkgrid label{display:flex;align-items:center;gap:6px;margin:0;color:var(--navy);font-weight:normal;cursor:pointer}
-.chkgrid input{width:auto}
+.f{margin-bottom:10px}.f label{display:block;font-size:13px;margin-bottom:3px;color:var(--mut)}.f input,.f select{width:100%}.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}
+.locs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}.locs input{grid-column:1/-1}
 #toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--navy);color:#fff;padding:10px 18px;border-radius:10px;display:none;z-index:99}
-#login{position:fixed;inset:0;background:linear-gradient(135deg,#0B2545,#1d4f7a);display:none;align-items:center;justify-content:center;z-index:200;padding:16px;overflow:auto}.lbox{background:#fff;border-radius:16px;padding:22px;width:100%;max-width:410px}.lbox input{width:100%}
-.ov{display:none;position:fixed;inset:0;background:#0005;z-index:35}
-@media(max-width:820px){aside{transform:translateX(100%)}aside.open{transform:translateX(0)}.ov.open{display:block}.shell{margin-right:0}.mbtn{display:inline-block}.grid{grid-template-columns:1fr}}
-</style></head><body>
-<div class="ov" id="ov" onclick="togSide()"></div>
-<aside id="side"><div class="brand"><span>🛡️ Safety Cairo 3A</span><button class="mbtn" onclick="togSide()">✕</button></div><nav id="nav"></nav></aside>
-<div class="shell">
-<header><div class="top"><button class="mbtn" onclick="togSide()">☰</button><span id="who" onclick="openMe()" style="cursor:pointer"></span><span class="sp"></span><span id="syncst" onclick="sync(1)" style="cursor:pointer" title="اضغط للمزامنة الآن"></span><button class="btn s" onclick="logout()" style="background:#1d4f7a;color:#fff">خروج</button></div><div class="bar" id="bar"></div></header>
-<main id="main"></main>
-</div>
-<div id="login"><div class="lbox"><h1 style="margin:0 0 10px;font-size:20px">🛡️ Safety Cairo 3A</h1><div id="lbody"></div></div></div>
-<div id="modal"><div class="box" id="mbox"></div></div><div id="toast"></div>
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+#login{position:fixed;inset:0;background:linear-gradient(135deg,#0B2545,#1d4f7a);display:none;align-items:center;justify-content:center;z-index:200;padding:16px;overflow:auto}.lbox{background:#fff;border-radius:16px;padding:22px;width:100%;max-width:400px}.lbox input{width:100%}</style></head><body>
+<header><div class="top"><b>🛡️ Safety Cairo 3A</b><span id="who" onclick="openMe()" style="cursor:pointer"></span><button class="btn s" onclick="logout()" style="background:#1d4f7a;color:#fff">خروج</button><span id="syncst" onclick="sync(1)" style="cursor:pointer" title="اضغط للمزامنة الآن"></span></div><div class="bar" id="bar"></div><nav id="nav"></nav></header>
+<div id="login"><div class="lbox"><h1 style="margin:0 0 10px;font-size:20px">🛡️ Safety Cairo 3A</h1><div id="lbody"></div></div></div><main id="main"></main><div id="modal"><div class="box" id="mbox"></div></div><div id="toast"></div>
 <script>
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const rng=(a,b)=>Array.from({length:b-a+1},(_,i)=>a+i);
 const td=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');};
-const nowTime=()=>{const d=new Date();return String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');};
-const togSide=()=>{$('side').classList.toggle('open');$('ov').classList.toggle('open');};
-
 const SECT={fattening:'تسمين',breeders:'الأمهات تربية',breedprod:'الأمهات إنتاج',hatchery:'معمل تفريخ'};
-const COND={ok:'سليمة',maint:'صيانة',bad:'تالفة',stop:'متوقفة'},COND_E={ok:'سليمة',maint:'صيانة',bad:'تالفة'};
-const EXTK={abc:'بودرة',co2:'ثاني أكسيد الكربون',foam:'فوم',water:'ماء',oth:'أخرى'};
-const EXTLIFE={abc:10,foam:10,water:10,co2:20,oth:10};
-const EXT_CHK=[['press','مؤشر الضغط'],['pin','التيلة والختم'],['hose','الخرطوم والقاذف'],['body','سلامة الجسم'],['mount','التعليق واللوحة']];
+const COND={ok:'سليمة',maint:'صيانة',bad:'تالفة',stop:'متوقفة'},COND_E={ok:'سليمة',maint:'صيانة',bad:'تالفة'},EXTK={abc:'بودرة',co2:'ثاني أكسيد الكربون',foam:'فوم',water:'ماء',oth:'أخرى'};
 const FIRE={tank:'خزان المياه',pj:'طلمبة جوكي',pe:'طلمبة كهرباء',pd:'طلمبة ديزل',box:'صندوق حريق',hose:'خرطوم حريق',nozzle:'قاذف مياه (باشبوري)',hyd:'عسكري حريق'};
 const NOTE={nc:'عدم مطابقة',unsafe:'حالة / تصرف غير آمن',fire:'حريق ومعدات',bio:'أمن حيوي ونظافة',env:'بيئة',good:'ملاحظة إيجابية',oth:'أخرى'};
 const PERM={hot:'أعمال ساخنة',height:'أعمال على ارتفاع',elec:'أعمال كهرباء',conf:'أماكن مغلقة (صوامع/خزانات)',dig:'حفر',oth:'أخرى'};
-/* ---------- التخزين المحلي ---------- */
+const SEV={low:'بسيطة',mid:'متوسطة',high:'جسيمة',fat:'وفاة'},LVL={low:'منخفض',mid:'متوسط',high:'عالٍ'},NUM=Object.fromEntries([1,2,3,4,5].map(n=>[n,n]));
+const OPS={run:'تعمل',empty:'فاضية',maint:'تحت صيانة',stop:'متوقفة'};
+// نوع السجل: [الاسم, أيقونة, الحقول [مفتاح, عنوان, نوع(t/n/d/s/x/p), خيارات, إجباري]]
+const TY={
+ farm:{l:'بيانات المزرعة',f:[['ops','الحالة الفعلية للمزرعة','s',OPS],['houses','عدد العنابر','n'],['workers','عدد العاملين','n'],['cap','الطاقة الاستيعابية (طائر)','n'],['start','تاريخ التشغيل','d'],['sup','مشرف المزرعة','t'],['tel','هاتف المشرف','t'],['hosp','أقرب مستشفى / وحدة صحية','t'],['km','المسافة للمستشفى (كم)','n'],['note','ملاحظات ثابتة','x']]},
+ ext:{l:'طفاية',f:[['kind','النوع','s',EXTK,1],['cap','السعة (مثال: 6 كجم)','t'],['refill','آخر تعبئة','d'],['exp','تاريخ انتهاء الصلاحية','d'],['cond','الحالة','s',COND_E],['note','ملاحظات','x']]},
+ fire:{l:'شبكة الحريق',f:[['kind','المكوّن','s',FIRE,1],['spec','المواصفات (سعة / قطر / طول)','t'],['test','آخر اختبار','d'],['cond','الحالة','s',COND],['note','ملاحظات','x']]},
+ round:{l:'مرور يومي',f:[]},
+ note:{l:'ملاحظة عامة',pl:'الملاحظات العامة',ic:'📝',f:[['date','التاريخ','d',0,1],['kind','نوع الملاحظة','s',NOTE,1],['where','تحديد المكان بدقة','t'],['desc','وصف الملاحظة','x',0,1],['photo','صورة الملاحظة','p'],['status','الحالة','s',{open:'مفتوحة',closed:'مغلقة'}]]},
+ incident:{l:'حادث',pl:'الحوادث',ic:'🚑',f:[['date','التاريخ','d',0,1],['desc','ما حدث','x',0,1],['sev','الشدة','s',SEV,1],['who','المصاب','t'],['inj','الإصابة','t'],['cause','السبب','x'],['act','الإجراء المتخذ','x']]},
+ near:{l:'حادث وشيك',pl:'الحوادث الوشيكة',ic:'⚠️',f:[['date','التاريخ','d',0,1],['desc','ما حدث','x',0,1],['lvl','الخطورة','s',LVL],['act','الإجراء المتخذ','x'],['photo','صورة','p']]},
+ permit:{l:'تصريح عمل',pl:'تصاريح العمل',ic:'📄',f:[['kind','نوع العمل','s',PERM,1],['work','وصف العمل','t',0,1],['by','المنفذ / المقاول','t'],['from','من تاريخ','d'],['to','إلى تاريخ','d'],['status','الحالة','s',{req:'طلب',ok:'معتمد',done:'منتهي',no:'مرفوض'}],['appr','اعتمده','t']]},
+ risk:{l:'تقييم مخاطر',pl:'تقييم المخاطر',ic:'🎯',f:[['act','النشاط','t',0,1],['haz','الخطر','t',0,1],['l','الاحتمال (1-5)','s',NUM],['s','الشدة (1-5)','s',NUM],['ctl','إجراءات التحكم','x'],['rl','الاحتمال بعد التحكم','s',NUM],['rs','الشدة بعد التحكم','s',NUM]]},
+ training:{l:'تدريب',pl:'التدريب',ic:'🎓',f:[['date','التاريخ','d',0,1],['course','الدورة / الموضوع','t',0,1],['trainer','المدرّب','t'],['att','الحاضرون (الأسماء)','x'],['note','ملاحظات','x']]},
+ ppe:{l:'مهمات وقاية',pl:'المهمات المسلَّمة',ic:'🦺',f:[['date','تاريخ التسليم','d',0,1],['item','المهمة','t',0,1],['qty','الكمية','n'],['to','المستلم','t',0,1],['from','المسلِّم','t']]}};
+const NAV=[['home','🏠','المؤشرات'],['feed','📰','نشاط الفريق'],['farm','🏭','بيانات المزرعة'],['round','✅','المرور اليومي'],['note','📝','الملاحظات'],['incident','🚑','الحوادث'],['near','⚠️','الوشيكة'],['permit','📄','التصاريح'],['risk','🎯','المخاطر'],['training','🎓','التدريب'],['ppe','🦺','المهمات'],['report','📊','التقارير'],['users','👥','المستخدمون'],['settings','⚙️','الإعدادات']];
+let DB={items:[],del:[]},LOC={st:'',fm:'',hs:''},PAGE='home',CFG={},PHOTO=null,FM={ext:[],fire:[]};
+/* ---------- تخزين ---------- */
 const idb=()=>new Promise((res,rej)=>{const r=indexedDB.open('hse_simple',1);r.onupgradeneeded=()=>r.result.createObjectStore('k');r.onsuccess=()=>res(r.result);r.onerror=rej;});
 async function kvGet(k){try{const d=await idb();return await new Promise(r=>{const q=d.transaction('k').objectStore('k').get(k);q.onsuccess=()=>r(q.result);q.onerror=()=>r();});}catch(e){try{return JSON.parse(localStorage.getItem('kv_'+k));}catch(e2){return null;}}}
 async function kvSet(k,v){try{const d=await idb();await new Promise(r=>{const t=d.transaction('k','readwrite');t.objectStore('k').put(v,k);t.oncomplete=r;t.onerror=r;});}catch(e){try{localStorage.setItem('kv_'+k,JSON.stringify(v));}catch(e2){toast('تعذّر الحفظ المحلي',1);}}}
 let pt;function persist(){clearTimeout(pt);pt=setTimeout(()=>{kvSet('db',DB);updSync();sync();},300);}
 const saveCfg=()=>localStorage.setItem('cfg',JSON.stringify(CFG));
-function toast(m,bad){const t=$('toast');t.textContent=m;t.style.background=bad?'#b33':'';t.style.display='block';setTimeout(()=>t.style.display='none',2800);}
-
-/* ---------- إدارة المواقع (الواحات / ريجوا / مفتوح) والمكان الهرمي ---------- */
-const getSites=()=>[...new Set(['الواحات','ريجوا',...(DB.sites||[])])];
-function addSite(p){
- const v=prompt('اكتب اسم الموقع الجديد (مثال: شرق العوينات، توشكى، الصالحية...):');
- if(!v||!v.trim())return;const s=v.trim();
- DB.sites=[...new Set([...getSites(),s])];persist();
- if(p==='b'){LOC.site=s;localStorage.setItem('loc',JSON.stringify(LOC));render(true);}
- else{const el=$(p+'_site');if(el){el.innerHTML=siteOpts(s,false);el.value=s;}}
- toast('تمت إضافة الموقع: '+s);
-}
-const siteOpts=(cur,bar)=>`<option value="">${bar?'كل المواقع (الكل)':'اختر الموقع *'}</option>${getSites().map(s=>`<option value="${esc(s)}" ${s===cur?'selected':''}>${esc(s)}</option>`).join('')}`;
-const fmName=f=>String(f)==='0'?'مكان آخر':'مزرعة '+f;
+function toast(m,bad){const t=$('toast');t.textContent=m;t.style.background=bad?'#b33':'';t.style.display='block';setTimeout(()=>t.style.display='none',2600);}
+/* ---------- المكان ---------- */
 const hsName=h=>!h?'عام للمزرعة':h==='h0'?'مكان آخر':h[0]==='o'?h.slice(2):'عنبر '+h.slice(1);
-const place=r=>[r.site||'الواحات',SECT[r.st],fmName(r.fm),hsName(r.hs)].filter(Boolean).join(' › ');
-const scopeName=s=>[s.site||'كل المواقع',SECT[s.st]||'',s.fm!==''?fmName(s.fm):'',s.hs?hsName(s.hs):''].filter(Boolean).join(' › ');
-const inScope=(r,s=LOC)=>{
- const rSite=r.site||'الواحات';
- return (!s.site||rSite===s.site)&&(!s.st||r.st===s.st)&&(s.fm===''||String(r.fm)===String(s.fm))&&(!s.hs||r.hs===s.hs||(s.hs.startsWith('o:')&&String(r.hs||'').startsWith('o:')&&r.hs.toLowerCase().includes(s.hs.slice(2).toLowerCase())));
-};
-const hasFarm=()=>LOC.site&&LOC.st&&LOC.fm!=='';
-function needFarm(){if(hasFarm())return true;toast('اختر الموقع والقطاع والمزرعة من الشريط العلوي أولًا',1);const b=$('bar');b.classList.remove('flash');void b.offsetWidth;b.classList.add('flash');return false;}
-
-function selHTML(p,v,bar){
- const o=(arr,cur)=>arr.map(([k,l])=>`<option value="${k}" ${String(k)===String(cur)?'selected':''}>${l}</option>`).join('');
- const hs=v.hs||'',isO=hs.startsWith('o:'),z=String(v.fm)==='0';
- return `<select id="${p}_site">${siteOpts(v.site||'',bar)}</select><button type="button" class="btn s" title="إضافة موقع جديد" onclick="addSite('${p}')">+ موقع</button>
- <select id="${p}_st"><option value="">${bar?'كل القطاعات':'اختر القطاع *'}</option>${o(Object.entries(SECT),v.st)}</select>
- <select id="${p}_fm" onchange="fmChg('${p}')"><option value="">${bar?'كل المزارع':'اختر المزرعة *'}</option>${o(rng(0,21).map(n=>[n,fmName(n)]),v.fm)}</select>
- <select id="${p}_hs" onchange="hsChg('${p}')" style="display:${z?'none':''}"><option value="">${bar?'كل العنابر':'عام للمزرعة'}</option>${o(rng(1,16).map(n=>['h'+n,'عنبر '+n]),isO||z?'':hs)}<option value="o" ${isO&&!z?'selected':''}>مكان آخر…</option></select>
- <input id="${p}_ft" placeholder="اسم المكان (الإدارة، البوابة…)" value="${z&&isO?esc(hs.slice(2)):''}" style="display:${z?'':'none'}">
- <input id="${p}_ht" placeholder="اسم المكان (مولد، مخزن، سكن…)" value="${isO&&!z?esc(hs.slice(2)):''}" style="display:${isO&&!z?'':'none'}">`;
-}
+const place=r=>[SECT[r.st],fmName(r.fm),hsName(r.hs)].join(' › ');
+const scopeName=s=>[SECT[s.st]||'كل القطاعات',s.fm!==''?fmName(s.fm):'',s.hs?hsName(s.hs):''].filter(Boolean).join(' › ');
+const inScope=(r,s=LOC)=>(!s.st||r.st===s.st)&&(s.fm===''||String(r.fm)===String(s.fm))&&(!s.hs||r.hs===s.hs||(s.hs.startsWith('o:')&&String(r.hs||'').startsWith('o:')&&r.hs.toLowerCase().includes(s.hs.slice(2).toLowerCase())));
+const hasFarm=()=>LOC.st&&LOC.fm!=='';
+function needFarm(){if(hasFarm())return true;toast('اختر القطاع والمزرعة من الشريط العلوي أولًا',1);const b=$('bar');b.classList.remove('flash');void b.offsetWidth;b.classList.add('flash');return false;}
+function selHTML(p,v,bar){const o=(arr,cur)=>arr.map(([k,l])=>`<option value="${k}" ${String(k)===String(cur)?'selected':''}>${l}</option>`).join('');const hs=v.hs||'',isO=hs.startsWith('o:'),z=String(v.fm)==='0';
+ return `<select id="${p}_st"><option value="">${bar?'كل القطاعات':'اختر القطاع'}</option>${o(Object.entries(SECT),v.st)}</select>
+ <select id="${p}_fm" onchange="fmChg('${p}')"><option value="">${bar?'كل المزارع':'اختر المزرعة'}</option>${o(rng(0,21).map(n=>[n,fmName(n)]),v.fm)}</select>
+ <select id="${p}_hs" onchange="hsChg('${p}')" style="display:${z?'none':''}"><option value="">${bar?'كل العنابر':'عام للمزرعة'}</option>${o(rng(1,12).map(n=>['h'+n,'عنبر '+n]),isO||z?'':hs)}<option value="o" ${isO&&!z?'selected':''}>مكان آخر…</option></select>
+ <input id="${p}_ft" placeholder="اكتب اسم المكان (الإدارة، الأرج…)" value="${z&&isO?esc(hs.slice(2)):''}" style="grid-column:1/-1;display:${z?'':'none'}">
+ <input id="${p}_ht" placeholder="اسم المكان (مولد، مخزن، سكن…)" value="${isO&&!z?esc(hs.slice(2)):''}" style="grid-column:1/-1;display:${isO&&!z?'':'none'}">`;}
 const hsChg=p=>{$(p+'_ht').style.display=$(p+'_hs').value==='o'?'':'none';};
 function fmChg(p){const z=$(p+'_fm').value==='0';$(p+'_ft').style.display=z?'':'none';$(p+'_hs').style.display=z?'none':'';$(p+'_ht').style.display=(!z&&$(p+'_hs').value==='o')?'':'none';}
-function readLoc(p){const fm=$(p+'_fm').value;let h;if(fm==='0'){const t=$(p+'_ft').value.trim();h=t?'o:'+t:'';}else{h=$(p+'_hs').value;if(h==='o')h=$(p+'_ht').value.trim()?'o:'+$(p+'_ht').value.trim():'';}return {site:$(p+'_site').value,st:$(p+'_st').value,fm,hs:h};}
+function readLoc(p){const fm=$(p+'_fm').value;let h;if(fm==='0'){const t=$(p+'_ft').value.trim();h=t?'o:'+t:'';}else{h=$(p+'_hs').value;if(h==='o')h=$(p+'_ht').value.trim()?'o:'+$(p+'_ht').value.trim():'';}return {st:$(p+'_st').value,fm,hs:h};}
 function barChg(){LOC=readLoc('b');localStorage.setItem('loc',JSON.stringify(LOC));render(true);}
-function renderBar(){
- $('bar').innerHTML=`<label>📍 النطاق:</label>${selHTML('b',LOC,1)}`;
- $('bar').querySelectorAll('select').forEach(s=>s.onchange=()=>{if(s.id==='b_hs')$('b_ht').style.display=s.value==='o'?'':'none';if(s.id==='b_fm')fmChg('b');barChg();});
- $('b_ht').onchange=barChg;$('b_ft').onchange=barChg;
-}
-
-/* ---------- حساب الصلاحية التلقائي للطفاية + مسح رقم المسلسل ---------- */
-function calcExtExp(kind,mfg){
- const y=parseInt(mfg);if(!y||y<1990||y>2100)return '';
- const life=EXTLIFE[kind]||10;
- return (y+life)+'-12-31';
-}
-function autoExpForm(){
- const k=$('x_kind')?.value,m=$('x_mfg')?.value,ex=$('x_exp');
- if(ex&&m){const d=calcExtExp(k,m);if(d)ex.value=d;}
-}
-async function scanSN(targetId){
- if(!('BarcodeDetector' in window)){
-  const v=prompt('المتصفح لا يدعم المسح المباشر بالكاميرا — اكتب أو الصق رقم المسلسل هنا:');
-  if(v!==null&&$(targetId))$(targetId).value=v.trim();
-  return;
- }
- try{
-  const stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'environment'}});
-  const ov=document.createElement('div');
-  ov.style.cssText='position:fixed;inset:0;background:#000d;z-index:300;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;padding:16px';
-  ov.innerHTML='<p style="margin-bottom:10px">📷 وجّه الكاميرا نحو باركود أو رقم مسلسل الطفاية</p><video autoplay playsinline style="width:100%;max-width:400px;border-radius:12px;border:2px solid var(--orange)"></video><button class="btn d" style="margin-top:14px" id="stopScan">إلغاء</button>';
-  document.body.appendChild(ov);
-  const vid=ov.querySelector('video');vid.srcObject=stream;
-  const det=new BarcodeDetector();let active=true;
-  const stop=()=>{active=false;stream.getTracks().forEach(t=>t.stop());ov.remove();};
-  ov.querySelector('#stopScan').onclick=stop;
-  const loop=async()=>{
-   if(!active)return;
-   try{const codes=await det.detect(vid);if(codes.length){$(targetId).value=codes[0].rawValue;toast('تم مسح الرقم: '+codes[0].rawValue);stop();return;}}catch(e){}
-   requestAnimationFrame(loop);
-  };
-  loop();
- }catch(e){toast('تعذّر فتح الكاميرا — أدخل الرقم يدويًا',1);}
-}
-
-/* ---------- حساب الإنذارات الزمنية (SLA) وتكرار الصيانات ---------- */
-function getSLA(r){
- if(r.status==='closed'||!r.lvl)return null;
- const hrs=SLA_H[r.lvl]||72;
- const start=new Date((r.date||td())+'T'+(r.time||'08:00')).getTime();
- const due=start+hrs*3600000;
- const leftH=Math.round((due-Date.now())/3600000);
- return {over:leftH<0,leftH,hrs,due};
-}
-function maintCount(assetId,assetName){
- return DB.items.filter(x=>x.type==='maint'&&((assetId&&x.asset_id===assetId)||(assetName&&x.asset_name===assetName))).length;
-}
-
+function renderBar(){$('bar').innerHTML=`<label>📍 المكان:</label><span class="locs" style="display:contents">${selHTML('b',LOC,1)}</span>`;
+ $('bar').querySelectorAll('select').forEach(s=>s.onchange=()=>{if(s.id==='b_hs')$('b_ht').style.display=s.value==='o'?'':'none';barChg();});$('b_ht').onchange=barChg;$('b_ft').onchange=barChg;}
 /* ---------- عرض السجلات ---------- */
 const sc=r=>r.type==='risk'?(+r.l||0)*(+r.s||0):0;
-function title(r){
- const T=TY[r.type];
- switch(r.type){
-  case'ext':return 'طفاية '+(EXTK[r.kind]||'')+(r.cap?' — '+r.cap:'')+(r.sn?' [SN: '+r.sn+']':'');
-  case'fire':return FIRE[r.kind]||'';
-  case'note':return (NOTE[r.kind]||'')+' — '+(r.desc||'').slice(0,50);
-  case'incident':case'near':return (r.desc||'').slice(0,60);
-  case'permit':return (PERM[r.kind]||'')+' — '+(r.work||'');
-  case'risk':return r.act||'';
-  case'maint':return (r.asset_name||'صيانة')+' — '+(r.issue||'').slice(0,45);
-  case'training':return r.course||'';
-  case'ppe':return (r.item||'')+(r.qty?' × '+r.qty:'');
-  case'round':return 'مرور يومي';
-  default:return T?T.l:'';
- }
-}
-function badge(r){
- const c=r.cond||'ok';
- if(r.type==='ext'||r.type==='fire'){
-  const b=[[c==='ok'?'g':c==='maint'?'a':'r',COND[c]]];
-  if(r.type==='ext'&&r.exp&&r.exp<td())b.push(['r','منتهية الصلاحية']);
-  const mc=maintCount(r.id,title(r));if(mc>0)b.push([mc>=3?'r':mc===2?'a':'y','صيانات: '+mc]);
-  return b;
- }
- if(r.type==='note'||r.type==='near'){
-  const b=[[r.status==='closed'?'g':'r',r.status==='closed'?(r.type==='near'?'تم التنفيذ':'مغلقة'):(r.type==='near'?'قيد التنفيذ':'مفتوحة')]];
-  if(r.lvl)b.push([r.lvl==='high'?'r':r.lvl==='mid'?'a':'g','خطورة: '+LVL[r.lvl]]);
-  const sla=getSLA(r);if(sla)b.push([sla.over?'r':'a',sla.over?`🚨 متأخر ${Math.abs(sla.leftH)} س`:`⏳ متبقي ${sla.leftH} س`]);
-  return b;
- }
- if(r.type==='incident')return [[r.sev==='low'?'a':'r',SEV[r.sev]||'']];
+function title(r){const T=TY[r.type];switch(r.type){case'ext':return 'طفاية '+(EXTK[r.kind]||'')+(r.cap?' — '+r.cap:'');case'fire':return FIRE[r.kind]||'';case'note':return (NOTE[r.kind]||'')+' — '+(r.desc||'').slice(0,50);
+ case'incident':case'near':return (r.desc||'').slice(0,60);case'permit':return (PERM[r.kind]||'')+' — '+(r.work||'');case'risk':return r.act||'';case'training':return r.course||'';case'ppe':return (r.item||'')+(r.qty?' × '+r.qty:'');case'round':return 'مرور يومي';default:return T.l;}}
+function badge(r){const c=r.cond||'ok';if(r.type==='ext'||r.type==='fire'){const b=[[c==='ok'?'g':c==='maint'?'a':'r',COND[c]]];if(r.type==='ext'&&r.exp&&r.exp<td())b.push(['r','منتهية الصلاحية']);return b;}
+ if(r.type==='note')return [[r.status==='closed'?'g':'r',r.status==='closed'?'مغلقة':'مفتوحة']];if(r.type==='incident')return [[r.sev==='low'?'a':'r',SEV[r.sev]||'']];if(r.type==='near')return [[r.lvl==='high'?'r':r.lvl==='mid'?'a':'g',LVL[r.lvl]||'']];
  if(r.type==='permit'){const x=r.status==='ok'&&r.to&&r.to<td();return [[x?'r':r.status==='ok'?'g':r.status==='no'?'r':'a',x?'منتهٍ':({req:'طلب',ok:'معتمد',done:'منتهي',no:'مرفوض'}[r.status]||'')]];}
- if(r.type==='risk'){const s=sc(r);return [[s>=15?'r':s>=8?'a':'g',s+(s>=15?' حرجة':s>=8?' عالية':' مقبولة')]];}
- if(r.type==='maint'){
-  const mc=maintCount(r.asset_id,r.asset_name);
-  return [[r.status==='closed'?'g':'r',r.status==='closed'?'تم الإصلاح':'تحت الإصلاح'],[mc>=3?'r':mc===2?'a':'y','تكرار: '+mc+' مرة']];
- }
- return [];
-}
-function details(r){
- const out=[];
- for(const [k,l,t,o] of TY[r.type].f){
-  if(['photo','note'].includes(k)||r[k]==null||r[k]==='')continue;
-  if(['kind','cond','status','sev','lvl','ops'].includes(k)&&t==='s'&&r.type!=='farm')continue;
-  out.push([l,t==='s'?(o[r[k]]||r[k]):r[k]]);
- }
- if(r.closed_at)out.push(['وقت الإغلاق',fmtT(r.closed_at)]);
- if(r.type==='round'&&r.ch&&r.ch.length)out.push(['التغييرات',r.ch.join(' ؛ ')]);
- if(r.type==='note'&&r.tgtName)out.unshift(['العنصر',r.tgtName],['التغيير في الحالة',COND[r.from]+' ← '+COND[r.to]]);
- return out;
-}
-function card(r){
-/* ---------- الإحصاءات ولوحة المؤشرات التفاعلية والرسوم البيانية ---------- */
-function stats(s){
- const A=t=>DB.items.filter(r=>r.type===t&&inScope(r,s));
- const c3=a=>({n:a.length,ok:a.filter(x=>(x.cond||'ok')==='ok').length,maint:a.filter(x=>x.cond==='maint').length,bad:a.filter(x=>x.cond==='bad').length,stop:a.filter(x=>x.cond==='stop').length});
- const rd=A('round').sort((a,b)=>(b.date||'').localeCompare(a.date||''))[0];
- const f=DB.items.find(r=>r.id==='farm|'+(s.site||'الواحات')+'|'+s.st+'|'+s.fm);
- const notes=A('note').filter(x=>x.status!=='closed'&&x.kind!=='good');
- const nears=A('near').filter(x=>x.status!=='closed');
- const over=[...notes,...nears].filter(x=>getSLA(x)?.over).length;
- const risks=A('risk');
- return {
-  ext:c3(A('ext')),fire:c3(A('fire')),nc:notes.length,inc:A('incident').length,
-  near:nears.length,over,perm:A('permit').filter(x=>x.status==='ok'&&(!x.to||x.to>=td())).length,
-  riskCrit:risks.filter(x=>sc(x)>=15).length,riskMed:risks.filter(x=>sc(x)>=8&&sc(x)<15).length,riskLow:risks.filter(x=>sc(x)<8).length,
-  maintOpen:A('maint').filter(x=>x.status!=='closed').length,
-  last:rd&&rd.date,ops:f&&f.ops,cycle:f&&f.cycle,age:f&&f.age,stdExt:+(f&&f.std_ext)||0,
-  expired:A('ext').filter(x=>x.exp&&x.exp<td()).length
- };
-}
-const tile=(l,v,c,fn='')=>`<div class="tile ${fn?'clk':''}" ${fn?`onclick="${fn}"`:''}><small>${l}</small><b style="color:${c||'inherit'}">${v}</b></div>`;
+ if(r.type==='risk'){const s=sc(r);return [[s>=15?'r':s>=8?'a':'g',s+(s>=15?' حرجة':s>=8?' عالية':' مقبولة')]];}return [];}
+function details(r){const out=[];for(const [k,l,t,o] of TY[r.type].f){if(['photo','note'].includes(k)||r[k]==null||r[k]==='')continue;if(['kind','cond','status','sev','lvl','ops'].includes(k)&&t==='s'&&r.type!=='farm')continue;out.push([l,t==='s'?(o[r[k]]||r[k]):r[k]]);}return out;}
+function card(r){const d=details(r).slice(0,6);return `<div class="card"><div class="ct">${esc(title(r))}</div><div class="chips"><span class="chip p">📍 ${esc(place(r))}</span>${badge(r).map(b=>`<span class="bd ${b[0]}">${esc(b[1])}</span>`).join('')}${r.date?`<span class="chip">${r.date}</span>`:''}</div>
+ <div class="meta">${d.map(x=>`<span><b>${esc(x[0])}:</b> ${esc(x[1])}</span>`).join('')}</div>${r.photo?`<img src="${r.photo}" style="max-width:260px;border-radius:8px;margin-top:6px">`:''}
+ ${aud(r)}<div class="act">${canEditRec(r)?`<button class="btn s" onclick="openForm('${r.type}','${r.id}')">✏️ تعديل</button>`:''}<button class="btn s" onclick="hist('${r.id}')">🕘 السجل</button>${canDelRec(r)?`<button class="btn s d" onclick="delRec('${r.id}')">🗑 حذف</button>`:''}</div></div>`;}
+const items=(t,s=LOC)=>DB.items.filter(r=>r.type===t&&inScope(r,s));
+/* ---------- نموذج الإضافة والتعديل ---------- */
+function openForm(type,id){if(id&&!canEditRec(DB.items.find(r=>r.id===id))){toast(DENY,1);return;}if(type==='note')return openNote(id);const ed=id?DB.items.find(r=>r.id===id):null;if(!ed&&!needFarm())return;const T=TY[type],v=ed||{st:LOC.st,fm:LOC.fm,hs:LOC.hs};PHOTO=ed?ed.photo||null:null;
+ const fld=([k,l,t,o,req])=>{const val=ed?ed[k]:(k==='date'?td():k==='cond'?'ok':k==='status'&&type==='note'?'open':k==='status'&&type==='permit'?'req':'');const id='x_'+k;
+  const inp=t==='s'?`<select id="${id}"><option value="">—</option>${Object.entries(o).map(([a,b])=>`<option value="${a}" ${String(val)===a?'selected':''}>${b}</option>`).join('')}</select>`:t==='x'?`<textarea id="${id}">${esc(val)}</textarea>`:t==='p'?`<input type="file" accept="image/*" capture="environment" onchange="pick(this)"><img id="pv" src="${PHOTO||''}" style="max-width:100%;margin-top:6px;display:${PHOTO?'block':'none'}">`:`<input id="${id}" type="${t==='n'?'number':t==='d'?'date':'text'}" value="${esc(val)}">`;
+  return `<div class="f ${t==='x'||t==='p'?'full':''}" style="${t==='x'||t==='p'?'grid-column:1/-1':''}"><label>${l}${req?' *':''}</label>${inp}</div>`;};
+ $('mbox').innerHTML=`<h2>${ed?'تعديل':'إضافة'} — ${T.l}</h2><div class="banner">📍 المكان (يمكنك تعديله هنا):<div class="locs" style="margin-top:6px">${selHTML('m',v)}</div></div><div class="grid">${T.f.map(fld).join('')}</div>
+ <div class="row"><button class="btn p" onclick="saveForm('${type}','${id||''}')">💾 حفظ</button><button class="btn" onclick="closeM()">إلغاء</button></div>`;$('modal').classList.add('on');}
+const closeM=()=>{$('modal').classList.remove('on');if(NEWR){NEWR=false;render();}};
+function pick(inp){const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=e=>{const im=new Image();im.onload=()=>{const k=Math.min(1,800/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);PHOTO=c.toDataURL('image/jpeg',.65);const p=$('pv');p.src=PHOTO;p.style.display='block';};im.src=e.target.result;};r.readAsDataURL(f);}
+function saveForm(type,id){if(id&&!canEditRec(DB.items.find(r=>r.id===id)))return;const L=readLoc('m');if(!L.st||L.fm===''){toast('حدّد القطاع والمزرعة أولًا',1);return;}const T=TY[type],old=id?DB.items.find(r=>r.id===id):null,r=old?{...old}:{id:type+'_'+Date.now()+Math.random().toString(36).slice(2,6),type,h:[]};
+ for(const [k,l,t,o,req] of T.f){let v=t==='p'?PHOTO:$('x_'+k).value.trim();if(req&&!v){toast('املأ الحقل: '+l,1);return;}r[k]=v;}
+ if(old){const ch=T.f.filter(([k])=>String(old[k]??'')!==String(r[k]??'')&&k!=='photo').map(([k,l])=>l);if(old.st!==L.st||old.fm!==L.fm||old.hs!==L.hs)ch.push('المكان');r.h=[...(old.h||[]),{t:Date.now(),by:who(),s:'عدّل: '+(ch.join('، ')||'—')}];}else r.h=[{t:Date.now(),by:who(),s:'إضافة'}];
+ Object.assign(r,L,{updated:Date.now(),by:who()});if(type==='farm')r.id='farm|'+L.st+'|'+L.fm;
+ DB.items=DB.items.filter(x=>x.id!==r.id).concat(r);persist();closeM();toast('تم الحفظ — '+place(r));render();}
+function delRec(id){if(!canDelRec(DB.items.find(r=>r.id===id))){toast(DENYDEL,1);return;}if(!confirm('حذف هذا السجل نهائيًا؟'))return;DB.items=DB.items.filter(r=>r.id!==id);DB.del.push({id,updated:Date.now()});persist();render();}
+function hist(id){const r=DB.items.find(x=>x.id===id);$('mbox').innerHTML=`<h2>سجل التعديلات</h2>${(r.h||[]).slice().reverse().map(x=>`<div class="card">${fmtT(x.t)} — <b>${esc(x.by||'')}</b><br>${esc(x.s)}</div>`).join('')||'<div class="empty">لا يوجد</div>'}<button class="btn" onclick="closeM()">إغلاق</button>`;$('modal').classList.add('on');}
+/* ---------- الإحصاءات ---------- */
+function stats(s){const A=t=>DB.items.filter(r=>r.type===t&&inScope(r,s)),c3=a=>({n:a.length,ok:a.filter(x=>(x.cond||'ok')==='ok').length,maint:a.filter(x=>x.cond==='maint').length,bad:a.filter(x=>x.cond==='bad').length,stop:a.filter(x=>x.cond==='stop').length}),rd=A('round').sort((a,b)=>(b.date||'').localeCompare(a.date||''))[0],f=DB.items.find(r=>r.id==='farm|'+s.st+'|'+s.fm);
+ return {ext:c3(A('ext')),fire:c3(A('fire')),nc:A('note').filter(x=>x.status!=='closed'&&x.kind!=='good').length,inc:A('incident').length,near:A('near').length,perm:A('permit').filter(x=>x.status==='ok'&&(!x.to||x.to>=td())).length,risk:A('risk').filter(x=>sc(x)>=15).length,last:rd&&rd.date,ops:f&&f.ops,expired:A('ext').filter(x=>x.exp&&x.exp<td()).length};}
+const tile=(l,v,c)=>`<div class="tile"><small>${l}</small><b style="color:${c||'inherit'}">${v}</b></div>`;
 const tri=x=>`${x.n} <small>(${x.ok}/${x.maint}/${x.bad})</small>`+(x.stop?` <b style="color:var(--red)">· متوقفة ${x.stop}</b>`:'');
+/* ---------- الصفحات ---------- */
+function farmsList(){const m=new Map();DB.items.forEach(r=>{if(r.st&&r.fm!=='')m.set(r.st+'|'+r.fm,{st:r.st,fm:String(r.fm)});});return [...m.values()].filter(f=>inScope({st:f.st,fm:f.fm,hs:''},{st:LOC.st,fm:LOC.fm,hs:''})).sort((a,b)=>Object.keys(SECT).indexOf(a.st)-Object.keys(SECT).indexOf(b.st)||a.fm-b.fm);}
+function pageHome(){const fl=farmsList();let h='';
+ if(hasFarm()){const s=stats(LOC),f=DB.items.find(r=>r.id==='farm|'+LOC.st+'|'+LOC.fm);h+=`<h2>📍 ${esc(scopeName(LOC))}</h2><div class="tiles">${tile('الحالة الفعلية',OPS[s.ops]||'—')}${tile('الطفايات',s.ext.n)}${tile('سليمة',s.ext.ok,'var(--green)')}${tile('صيانة',s.ext.maint,'var(--orange)')}${tile('تالفة',s.ext.bad,'var(--red)')}${tile('طفايات منتهية الصلاحية',s.expired,'var(--red)')}${tile('شبكة الحريق',s.fire.n)}${tile('الشبكة سليمة',s.fire.ok,'var(--green)')}${tile('الشبكة صيانة',s.fire.maint,'var(--orange)')}${tile('الشبكة تالفة',s.fire.bad,'var(--red)')}${tile('الشبكة متوقفة',s.fire.stop,'var(--red)')}${tile('عدم مطابقة مفتوحة',s.nc,'var(--red)')}${tile('الحوادث',s.inc)}${tile('الوشيكة',s.near)}${tile('تصاريح سارية',s.perm)}${tile('مخاطر حرجة',s.risk,'var(--red)')}${tile('آخر مرور',s.last||'لا يوجد')}</div>`;}
+ else h+=`<h2>📊 حالة المزارع ${LOC.st?'— '+SECT[LOC.st]:''}</h2>`;
+ h+=`<h2 style="font-size:16px">${hasFarm()?'مزارع القطاع':'كل المزارع المسجلة'}</h2><div class="wrap"><table><tr><th>القطاع</th><th>المزرعة</th><th>الحالة</th><th>طفايات (س/ص/ت)</th><th>الشبكة (س/ص/ت)</th><th>عدم مطابقة</th><th>آخر مرور</th></tr>${fl.map(f=>{const s=stats({st:f.st,fm:f.fm,hs:''});return `<tr class="k" onclick="setLoc('${f.st}','${f.fm}')"><td>${SECT[f.st]}</td><td><b>${fmName(f.fm)}</b></td><td>${OPS[s.ops]||'—'}</td><td>${tri(s.ext)}</td><td>${tri(s.fire)}</td><td style="color:${s.nc?'var(--red)':'inherit'}">${s.nc}</td><td>${s.last||'<span style="color:var(--red)">لا مرور</span>'}</td></tr>`;}).join('')||'<tr><td colspan="7" class="empty">لا توجد بيانات بعد — اختر القطاع والمزرعة وابدأ من «بيانات المزرعة»</td></tr>'}</table></div>`;h+=ncSection()+fireSection();return h;}
+function setLoc(st,fm){LOC={st,fm,hs:''};localStorage.setItem('loc',JSON.stringify(LOC));render(true);}
+function pageList(t){const T=TY[t],rs=items(t).sort((a,b)=>(b.date||b.updated+'').toString().localeCompare((a.date||a.updated+'').toString()));
+ return `<div class="row"><h2 style="margin:0;flex:1">${T.ic} ${T.pl} — ${esc(scopeName(LOC))} (${rs.length})</h2><button class="btn p" onclick="openForm('${t}')">+ إضافة</button></div>${rs.map(card).join('')||'<div class="empty">لا توجد سجلات في هذا المكان</div>'}`;}
+/* بيانات المزرعة: بيانات ثابتة + حصر الطفايات والشبكة */
+function pageFarm(){if(!hasFarm())return '<div class="empty">اختر القطاع والمزرعة من الشريط العلوي لإدخال بياناتها الأساسية وحصرها.</div>';
+ const f=DB.items.find(r=>r.id==='farm|'+LOC.st+'|'+LOC.fm);FM.ext=DB.items.filter(r=>r.type==='ext'&&inScope(r,{...LOC,hs:''})).map(r=>({...r}));FM.fire=DB.items.filter(r=>r.type==='fire'&&inScope(r,{...LOC,hs:''})).map(r=>({...r}));
+ return `<div class="row"><h2 style="margin:0;flex:1">🏭 ${esc(scopeName({...LOC,hs:''}))}</h2>${f&&!canEditRec(f)?'':`<button class="btn p" onclick="openForm('farm','${f?f.id:''}')">${f?'✏️ تعديل':'+ إدخال'} البيانات الأساسية</button>`}</div>
+ ${f?card(f):'<div class="card empty">لم تُسجَّل البيانات الأساسية لهذه المزرعة بعد.</div>'}<div id="fmT">${fmHTML()}</div>`;}
+const HSOPT=(v)=>`<option value="">عام</option>${rng(1,12).map(n=>`<option value="h${n}" ${v==='h'+n?'selected':''}>عنبر ${n}</option>`).join('')}<option value="o" ${(v||'').startsWith('o:')?'selected':''}>مكان آخر</option>`;
+const ROWS={ext:[['kind','النوع','s',EXTK],['cap','السعة','t'],['hs','المكان','h'],['refill','آخر تعبئة','d'],['exp','انتهاء الصلاحية','d'],['cond','الحالة','s',COND_E]],fire:[['kind','المكوّن','s',FIRE],['spec','المواصفات','t'],['hs','المكان','h'],['test','آخر اختبار','d'],['cond','الحالة','s',COND]]};
+function fmHTML(){return ['ext','fire'].map(t=>`<div class="card"><div class="row"><b style="flex:1">${t==='ext'?'🧯 حصر الطفايات':'🚒 حصر شبكة الحريق'} (${FM[t].length})</b><button class="btn s" onclick="fmAdd('${t}')">+ سطر</button></div><div class="wrap"><table><tr>${ROWS[t].map(c=>`<th>${c[1]}</th>`).join('')}<th></th></tr>
+ ${FM[t].map((r,i)=>`<tr>${ROWS[t].map(([k,l,ty,o])=>{const id=`r_${t}_${i}_${k}`,v=r[k]||'',ro=r.id&&!canEditRec(r)?'disabled':'';return '<td>'+(ty==='s'?`<select id="${id}" ${ro}><option value="">—</option>${Object.entries(o).map(([a,b])=>`<option value="${a}" ${(v||(k==='cond'?'ok':''))===a?'selected':''}>${b}</option>`).join('')}</select>`:ty==='h'?`<select id="${id}" ${ro} onchange="document.getElementById('${id}_t').style.display=this.value==='o'?'':'none'">${HSOPT(v)}</select><input id="${id}_t" ${ro} value="${esc(v.startsWith('o:')?v.slice(2):'')}" placeholder="اسم المكان" style="display:${v.startsWith('o:')?'':'none'}">`:`<input id="${id}" ${ro} type="${ty==='d'?'date':'text'}" value="${esc(v)}">`)+'</td>';}).join('')}<td style="white-space:nowrap">${!r.id||canEditRec(r)?`<button class="btn s" title="تكرار" onclick="fmDup('${t}',${i})">⧉</button>`:''}${!r.id||canDelRec(r)?`<button class="btn s d" onclick="fmDel('${t}',${i})">✕</button>`:''}</td></tr>`).join('')||'<tr><td colspan="7" class="empty">لا توجد سجلات — اضغط «+ سطر»</td></tr>'}</table></div></div>`).join('')+`<div class="row"><button class="btn p" onclick="fmSave()">💾 حفظ الحصر</button></div>`;}
+function fmCollect(){['ext','fire'].forEach(t=>FM[t]=FM[t].map((r,i)=>{const o={...r};ROWS[t].forEach(([k,l,ty])=>{const e=$(`r_${t}_${i}_${k}`);if(!e)return;let v=e.value;if(ty==='h'&&v==='o')v=$(`r_${t}_${i}_${k}_t`).value.trim()?'o:'+$(`r_${t}_${i}_${k}_t`).value.trim():'';o[k]=v;});return o;}));}
+const fmDraw=()=>$('fmT').innerHTML=fmHTML();
+function fmAdd(t){fmCollect();FM[t].push({type:t,cond:'ok',hs:LOC.hs||''});fmDraw();}
+function fmDup(t,i){fmCollect();const c={...FM[t][i]};delete c.id;delete c.h;FM[t].splice(i+1,0,c);fmDraw();}
+function fmDel(t,i){fmCollect();const r=FM[t][i];if(r.id){if(!canDelRec(r)){toast(DENYDEL,1);return;}if(!confirm('حذف نهائيًا؟'))return;DB.items=DB.items.filter(x=>x.id!==r.id);DB.del.push({id:r.id,updated:Date.now()});persist();}FM[t].splice(i,1);fmDraw();}
+function fmSave(){fmCollect();let n=0;for(const t of ['ext','fire'])for(const r of FM[t]){if(!r.kind||(r.id&&!canEditRec(r)))continue;const old=r.id&&DB.items.find(x=>x.id===r.id),o={...(old||{}),...r,type:t,st:LOC.st,fm:LOC.fm,cond:r.cond||'ok',updated:Date.now(),by:who()};
+  if(!old)Object.assign(o,{id:t+'_'+Date.now()+Math.random().toString(36).slice(2,6),h:[{t:Date.now(),by:who(),s:'إضافة (حصر المزرعة)'}]});else if(old.cond!==o.cond||old.hs!==o.hs)o.h=[...(old.h||[]),{t:Date.now(),by:who(),s:'تعديل الحصر'}];
+  DB.items=DB.items.filter(x=>x.id!==o.id).concat(o);if(old&&old.cond!==o.cond)afterCond(o.id,o.cond);n++;}persist();toast('تم حفظ '+n+' سجل في '+scopeName({...LOC,hs:''}));render();}
+/* المرور اليومي: يعدّل نفس الأصول */
+function pageRound(){PHOTO=null;if(!hasFarm())return '<div class="empty">اختر القطاع والمزرعة (والعنبر إن أردت) من الشريط العلوي لبدء المرور.</div>';
+ const as=[...items('ext'),...items('fire')];window.RA=as;
+ const prev=items('round').sort((a,b)=>b.date.localeCompare(a.date)).slice(0,8);
+ return `<h2>✅ مرور يومي — ${esc(scopeName(LOC))}</h2><div class="card"><div class="f" style="max-width:220px"><label>تاريخ المرور</label><input id="rd_d" type="date" value="${td()}"></div>
+ <p style="color:var(--mut);font-size:13px">راجع حالة كل عنصر، وعدّل ما تغيّر. التعديل يُحدّث الحصر الأصلي مباشرة ويظهر في المؤشرات والتقارير.</p>
+ ${as.map((a,i)=>`<div class="row" style="border-top:1px solid var(--line);padding-top:8px;margin:0"><span style="flex:1">${a.type==='ext'?'🧯':'🚒'} <b>${esc(title(a))}</b> <span class="chip p">${esc(hsName(a.hs))}</span></span><select id="ra${i}">${Object.entries(a.type==='ext'?COND_E:COND).map(([k,l])=>`<option value="${k}" ${(a.cond||'ok')===k?'selected':''}>${l}</option>`).join('')}</select></div>`).join('')||'<div class="empty">لا يوجد حصر لهذا المكان — أضفه من «بيانات المزرعة».</div>'}
+ <div class="f" style="margin-top:10px"><label>ملاحظات المرور</label><textarea id="rd_n"></textarea></div><div class="f"><label>📎 مرفق صورة (اختياري)</label><input type="file" accept="image/*" capture="environment" onchange="pick(this)"><img id="pv" style="max-width:100%;margin-top:6px;display:none"></div>
+ <div class="row"><button class="btn p" onclick="saveRound()">💾 حفظ المرور</button><button class="btn o" onclick="openForm('note')">+ ملاحظة عامة</button></div></div>
+ <h2 style="font-size:16px">آخر المرورات</h2>${prev.map(card).join('')||'<div class="empty">لا توجد مرورات</div>'}`;}
+function saveRound(){const as=window.RA||[],d=$('rd_d').value,ch=[];as.forEach((a,i)=>{const v=$('ra'+i).value,idx=DB.items.findIndex(x=>x.id===a.id);if(idx<0)return;const o={...DB.items[idx],chk:d};if(v!==(a.cond||'ok')){ch.push(title(a)+' ('+hsName(a.hs)+'): '+COND[a.cond||'ok']+' ← '+COND[v]);o.h=[...(o.h||[]),{t:Date.now(),by:who(),s:'مرور '+d+': '+COND[a.cond||'ok']+' ← '+COND[v]}];o.cond=v;o.updated=Date.now();afterCond(a.id,v);}DB.items[idx]=o;});
+ DB.items.push({id:'round_'+Date.now(),type:'round',st:LOC.st,fm:LOC.fm,hs:LOC.hs,date:d,note:$('rd_n').value.trim(),photo:PHOTO||null,ch,n:as.length,updated:Date.now(),by:who(),h:[{t:Date.now(),by:who(),s:'مرور'}]});persist();toast('تم المرور'+(ch.length?' وتحديث '+ch.length+' عنصر':''));render();}
+TY.round.f=[['date','التاريخ','d'],['n','عدد العناصر المفحوصة','n'],['note','ملاحظات','x']];
+const _det=details;details=function(r){const d=_det(r);if(r.type==='round'&&r.ch&&r.ch.length)d.push(['التغييرات',r.ch.join(' ؛ ')]);if(r.type==='note'&&r.tgtName)d.unshift(['العنصر',r.tgtName],['التغيير في الحالة',COND[r.from]+' ← '+COND[r.to]]);return d;};
+/* التقارير */
+function pageReport(){return `<h2>📊 التقارير — ${esc(scopeName(LOC))}</h2><div class="card"><p>حدّد المكان من الشريط العلوي ثم اختر:</p><div class="row">
+ <button class="btn p" onclick="needFarm()&&report()">🖨 تقرير المكان الكامل (طباعة / PDF)</button><button class="btn o" onclick="compare()">🖨 جدول مقارنة المزارع</button><button class="btn" onclick="csv()">⬇️ تصدير بيانات المكان (Excel)</button></div>
+ <p style="color:var(--mut);font-size:13px">التقرير يضم: الحالة الفعلية، الطفايات، شبكة الحريق، عدم المطابقة، المرور اليومي، الحوادث والوشيكة، المخاطر، التصاريح، التدريب، المهمات (المسلِّم والمستلم) — كلها بالتواريخ.</p></div>`;}
+const rtb=(h,rows)=>rows.length?`<table><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>${rows.join('')}</table>`:'<p style="color:#789">لا توجد بيانات</p>';
+const printWin=(t,b)=>{const w=window.open('','_blank');if(!w){toast('اسمح بالنوافذ المنبثقة',1);return;}w.document.write(`<!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8"><title>${esc(t)}</title><style>body{font-family:Tahoma,Arial;padding:20px;color:#0B2545}h1{font-size:19px;margin:0}h2{font-size:14px;background:#0B2545;color:#fff;padding:5px 9px;margin:14px 0 5px;-webkit-print-color-adjust:exact;print-color-adjust:exact}table{width:100%;border-collapse:collapse;font-size:11.5px}th,td{border:1px solid #ccd;padding:4px 6px;text-align:right}th{background:#eef2f7}</style></head><body>${b}</body></html>`);w.document.close();setTimeout(()=>w.print(),500);};
+function report(){const s=stats(LOC),f=DB.items.find(r=>r.id==='farm|'+LOC.st+'|'+LOC.fm);
+ const sec=(t,l,cols,fn)=>{const rs=items(t).sort((a,b)=>(b.date||'').localeCompare(a.date||''));return `<h2>${l} (${rs.length})</h2>`+rtb(cols,rs.map(r=>'<tr>'+fn(r).map(c=>`<td>${esc(c??'')}</td>`).join('')+'</tr>'));};
+ const P=r=>place(r);
+ printWin('تقرير المكان',`<h1>تقرير حالة المكان — ${esc(scopeName(LOC))}</h1><p>تاريخ التقرير ${new Date().toLocaleDateString('ar-EG')} · أعدّه: ${esc(who())} · الحالة الفعلية: ${OPS[s.ops]||'—'}</p>
+ ${f?`<h2>بيانات المزرعة</h2>`+rtb(['المشرف','الهاتف','العنابر','العاملون','الطاقة','أقرب مستشفى','المسافة'],['<tr>'+[f.sup,f.tel,f.houses,f.workers,f.cap,f.hosp,f.km].map(c=>`<td>${esc(c??'')}</td>`).join('')+'</tr>']):''}
+ <h2>ملخص</h2>${rtb(['طفايات (س/ص/ت)','الشبكة (س/ص/ت)','عدم مطابقة مفتوحة','حوادث','وشيكة','تصاريح سارية','مخاطر حرجة'],[`<tr><td>${tx(s.ext)}</td><td>${tx(s.fire)}</td><td>${s.nc}</td><td>${s.inc}</td><td>${s.near}</td><td>${s.perm}</td><td>${s.risk}</td></tr>`])}
+ ${sec('ext','الطفايات',['المكان','الطفاية','آخر تعبئة','انتهاء الصلاحية','الحالة','آخر فحص'],r=>[P(r),title(r),r.refill,r.exp,COND[r.cond||'ok'],r.chk])}
+ ${sec('fire','شبكة الحريق',['المكان','المكوّن','المواصفات','الحالة','آخر اختبار','آخر فحص'],r=>[P(r),title(r),r.spec,COND[r.cond||'ok'],r.test,r.chk])}
+ ${sec('note','عدم المطابقة والملاحظات',['التاريخ','المكان','النوع','العنصر والتغيير','الوصف','الحالة'],r=>[r.date,P(r)+(r.where?' — '+r.where:''),NOTE[r.kind],r.tgtName?r.tgtName+': '+COND[r.from]+' ← '+COND[r.to]:'',r.desc,r.status==='closed'?'مغلقة':'مفتوحة'])}
+ ${sec('round','المرور اليومي',['التاريخ','المفتش','التغييرات','ملاحظات'],r=>[r.date,r.by,(r.ch||[]).join(' ؛ '),r.note])}
+ ${sec('incident','الحوادث',['التاريخ','المكان','ما حدث','الشدة','المصاب','الإجراء'],r=>[r.date,P(r),r.desc,SEV[r.sev],r.who,r.act])}
+ ${sec('near','الحوادث الوشيكة',['التاريخ','المكان','ما حدث','الخطورة','الإجراء'],r=>[r.date,P(r),r.desc,LVL[r.lvl],r.act])}
+ ${sec('risk','تقييم المخاطر',['المكان','النشاط','الخطر','الدرجة','بعد التحكم','إجراءات التحكم'],r=>[P(r),r.act,r.haz,sc(r),(+r.rl||0)*(+r.rs||0)||'',r.ctl])}
+ ${sec('permit','تصاريح العمل',['المكان','النوع','العمل','المنفذ','من','إلى','الحالة','اعتمده'],r=>[P(r),PERM[r.kind],r.work,r.by,r.from,r.to,{req:'طلب',ok:'معتمد',done:'منتهي',no:'مرفوض'}[r.status],r.appr])}
+ ${sec('training','التدريبات',['التاريخ','المكان','الدورة','المدرّب','الحاضرون'],r=>[r.date,P(r),r.course,r.trainer,r.att])}
+ ${sec('ppe','المهمات المسلَّمة',['تاريخ التسليم','المكان','المهمة','الكمية','المستلم','المسلِّم'],r=>[r.date,P(r),r.item,r.qty,r.to,r.from])}`);}
+function compare(){const fl=farmsList().filter(f=>!LOC.st||f.st===LOC.st);printWin('مقارنة المزارع',`<h1>مقارنة المزارع — ${LOC.st?SECT[LOC.st]:'كل القطاعات'}</h1><p>${new Date().toLocaleDateString('ar-EG')}</p>`+rtb(['القطاع','المزرعة','الحالة','طفايات (س/ص/ت)','الشبكة (س/ص/ت)','عدم مطابقة','حوادث','تصاريح سارية','آخر مرور'],fl.map(f=>{const s=stats({st:f.st,fm:f.fm,hs:''});return `<tr><td>${SECT[f.st]}</td><td>${f.fm}</td><td>${OPS[s.ops]||''}</td><td>${tx(s.ext)}</td><td>${tx(s.fire)}</td><td>${s.nc}</td><td>${s.inc}</td><td>${s.perm}</td><td>${s.last||''}</td></tr>`;})));}
+function csv(){const rows=DB.items.filter(r=>r.type!=='user'&&inScope(r)).map(r=>[TY[r.type].l,SECT[r.st],r.fm,hsName(r.hs),r.date||'',title(r),badge(r).map(b=>b[1]).join(' / '),details(r).map(x=>x[0]+': '+x[1]).join(' ؛ '),r.by||'',r.updated?fmtT(r.updated):'']);
+ const q=v=>'"'+String(v??'').replace(/"/g,'""')+'"',t=['النوع','القطاع','المزرعة','العنبر / المكان','التاريخ','البند','الحالة','التفاصيل','بواسطة','وقت آخر تعديل'].map(q).join(',')+'\n'+rows.map(r=>r.map(q).join(',')).join('\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+t],{type:'text/csv;charset=utf-8'}));a.download='hse_'+td()+'.csv';a.click();}
+/* الإعدادات + المزامنة */
+const backup=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(DB)],{type:'application/json'}));a.download='hse_backup_'+td()+'.json';a.click();};
+function restore(i){if(!canUsers())return;const f=i.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const d=JSON.parse(r.result);if(!d.items)throw 0;DB=d;persist();render();toast('تم الاسترجاع');}catch(e){toast('ملف غير صالح',1);}};r.readAsText(f);}
+/* ---------- ربط الملاحظات بالحصر + الأوفلاين ---------- */
+const tx=x=>`${x.n} (${x.ok}/${x.maint}/${x.bad})`+(x.stop?` + متوقفة ${x.stop}`:'');
+function afterCond(id,to){if(to!=='ok')return;DB.items.forEach(n=>{if(n.type==='note'&&n.tgt===id&&n.status!=='closed'){n.status='closed';n.updated=Date.now();n.h=[...(n.h||[]),{t:Date.now(),by:who(),s:'أُغلقت تلقائيًا: عاد العنصر سليمًا'}];}});}
+function openNote(id){if(id&&!canEditRec(DB.items.find(r=>r.id===id))){toast(DENY,1);return;}const ed=id?DB.items.find(r=>r.id===id):null;if(!ed&&!needFarm())return;const v=ed||{st:LOC.st,fm:LOC.fm,hs:LOC.hs};PHOTO=ed?ed.photo||null:null;
+ const sel=(k,o,val)=>`<select id="${k}"><option value="">—</option>${Object.entries(o).map(([a,b])=>`<option value="${a}" ${val===a?'selected':''}>${b}</option>`).join('')}</select>`,F='grid-column:1/-1';
+ $('mbox').innerHTML=`<h2>${ed?'تعديل':'إضافة'} ملاحظة</h2><div class="banner">📍 المكان (يمكنك تعديله هنا):<div class="locs" style="margin-top:6px">${selHTML('m',v)}</div></div><div class="grid">
+  <div class="f"><label>التاريخ *</label><input id="n_date" type="date" value="${ed?ed.date:td()}"></div><div class="f"><label>نوع الملاحظة *</label>${sel('n_kind',NOTE,ed&&ed.kind)}</div>
+  ${ed?`<div class="f" style="${F}"><label>العنصر المرتبط</label><div class="banner" style="margin:0">${ed.tgtName?esc(ed.tgtName)+' — '+COND[ed.from]+' ← '+COND[ed.to]:'ملاحظة عامة لا تخص عنصرًا محددًا'}</div></div>`:`
+  <div class="f" style="${F}"><label>الملاحظة على ماذا بالضبط؟ *</label><select id="n_tgt" onchange="noteTgt()"></select></div>
+  <div id="n_ex" class="f" style="${F};display:none"><label>الحالة الجديدة للعنصر (تتحدّث في الحصر مباشرة)</label><select id="n_to"></select></div>
+  <div id="n_nw" style="${F};display:none" class="grid"><div class="f"><label>نوع العنصر الجديد</label><select id="n_nt" onchange="noteTgt()"><option value="ext">طفاية</option><option value="fire">شبكة الحريق</option></select></div><div class="f"><label id="n_nkl"></label><select id="n_nk"></select></div><div class="f"><label>السعة / المواصفات</label><input id="n_ns"></div><div class="f"><label>حالته الحالية</label><select id="n_nc"></select></div></div>`}
+  <div class="f" style="${F}"><label>تحديد المكان بدقة</label><input id="n_where" value="${esc(ed?ed.where||'':'')}"></div>
+  <div class="f" style="${F}"><label>وصف الملاحظة *</label><textarea id="n_desc">${esc(ed?ed.desc:'')}</textarea></div>
+  <div class="f" style="${F}"><label>صورة الملاحظة</label><input type="file" accept="image/*" capture="environment" onchange="pick(this)"><img id="pv" src="${PHOTO||''}" style="max-width:100%;margin-top:6px;display:${PHOTO?'block':'none'}"></div>
+  ${ed?`<div class="f"><label>حالة الملاحظة</label>${sel('n_status',{open:'مفتوحة',closed:'مغلقة'},ed.status)}</div>`:''}</div>
+  <div class="row"><button class="btn p" onclick="saveNote('${id||''}')">💾 حفظ</button><button class="btn" onclick="closeM()">إلغاء</button></div>`;$('modal').classList.add('on');
+ if(!ed){['m_st','m_fm','m_hs','m_ht','m_ft'].forEach(i=>$(i).addEventListener('change',noteList));noteList();}}
+function noteList(){const L=readLoc('m'),cur=$('n_tgt').value;if(!L.st||L.fm===''){$('n_tgt').innerHTML='<option value="">اختر القطاع والمزرعة أولًا</option>';noteTgt();return;}
+ const as=DB.items.filter(r=>(r.type==='ext'||r.type==='fire')&&r.st===L.st&&String(r.fm)===String(L.fm)&&(!L.hs||r.hs===L.hs||r.hs===''));
+ $('n_tgt').innerHTML=`<option value="">اختر…</option>${as.map(a=>`<option value="${a.id}" ${a.id===cur?'selected':''}>${a.type==='ext'?'🧯':'🚒'} ${esc(title(a))} — ${esc(hsName(a.hs))} (الآن: ${COND[a.cond||'ok']})</option>`).join('')}<option value="__new">➕ عنصر جديد غير مسجّل في الحصر</option><option value="__gen">ملاحظة عامة لا تخص عنصرًا محددًا</option>`;noteTgt();}
+function noteTgt(){const t=$('n_tgt').value,ex=$('n_ex'),nw=$('n_nw');ex.style.display=nw.style.display='none';
+ if(t&&t!=='__new'&&t!=='__gen'){const a=DB.items.find(x=>x.id===t);ex.style.display='';$('n_to').innerHTML=Object.entries(a.type==='ext'?COND_E:COND).map(([k,l])=>`<option value="${k}" ${k===(a.cond||'ok')?'selected':''}>${l}</option>`).join('');}
+ if(t==='__new'){nw.style.display='';const ty=$('n_nt').value;$('n_nkl').textContent=ty==='ext'?'نوع الطفاية':'المكوّن';$('n_nk').innerHTML=Object.entries(ty==='ext'?EXTK:FIRE).map(([k,l])=>`<option value="${k}">${l}</option>`).join('');$('n_nc').innerHTML=Object.entries(ty==='ext'?COND_E:COND).map(([k,l])=>`<option value="${k}">${l}</option>`).join('');}}
+function saveNote(id){if(id&&!canEditRec(DB.items.find(r=>r.id===id)))return;const L=readLoc('m');if(!L.st||L.fm===''){toast('حدّد القطاع والمزرعة أولًا',1);return;}const f=k=>$(k).value.trim();if(!f('n_kind')||!f('n_desc')||!f('n_date')){toast('املأ التاريخ والنوع والوصف',1);return;}
+ const now=Date.now(),by=who(),rid=()=>now+Math.random().toString(36).slice(2,6);let r;
+ if(id){const old=DB.items.find(x=>x.id===id);r={...old,date:f('n_date'),kind:f('n_kind'),where:f('n_where'),desc:f('n_desc'),photo:PHOTO,status:f('n_status')||old.status,st:L.st,fm:L.fm,hs:L.hs,updated:now,by};r.h=[...(old.h||[]),{t:now,by,s:'تعديل الملاحظة'}];}
+ else{const t=f('n_tgt');if(!t){toast('حدّد الملاحظة على ماذا بالضبط',1);return;}
+  r={id:'note_'+rid(),type:'note',date:f('n_date'),kind:f('n_kind'),where:f('n_where'),desc:f('n_desc'),photo:PHOTO,st:L.st,fm:L.fm,hs:L.hs,status:'open',updated:now,by,h:[{t:now,by,s:'إضافة'}]};
+  if(t==='__new'){const ty=$('n_nt').value,c=$('n_nc').value,k=$('n_nk').value,a={id:ty+'_'+rid(),type:ty,kind:k,[ty==='ext'?'cap':'spec']:f('n_ns'),cond:c,st:L.st,fm:L.fm,hs:L.hs,updated:now,by,chk:td(),h:[{t:now,by,s:'أُضيف من ملاحظة: '+f('n_desc').slice(0,40)}]};
+   DB.items.push(a);Object.assign(r,{tgt:a.id,tgtName:title(a)+' ('+hsName(a.hs)+') — عنصر جديد',from:c,to:c,status:c==='ok'?'closed':'open'});}
+  else if(t!=='__gen'){const i=DB.items.findIndex(x=>x.id===t),a=DB.items[i],to=$('n_to').value,from=a.cond||'ok';
+   Object.assign(r,{tgt:t,tgtName:title(a)+' ('+hsName(a.hs)+')',from,to,st:a.st,fm:a.fm,hs:a.hs,status:to==='ok'?'closed':'open'});
+   if(to!==from){DB.items[i]={...a,cond:to,chk:td(),updated:now,by,h:[...(a.h||[]),{t:now,by,s:'من ملاحظة: '+COND[from]+' ← '+COND[to]+' — '+f('n_desc').slice(0,40)}]};afterCond(t,to);}}}
+ DB.items=DB.items.filter(x=>x.id!==r.id).concat(r);persist();closeM();toast(r.tgt&&r.to!==r.from?'تم تحديث حالة العنصر وتسجيل الملاحظة':'تم تسجيل الملاحظة');render();}
+/* ---------- الخادم الموحّد (Supabase) + الدخول + المزامنة ---------- */
+const SERVER={url:'https://svuemhdglmnwjcfglowz.supabase.co',key:'sb_publishable_0pVWjeK5ITL8Now7iMmO0Q_VANl48fD'};   // ← يضبطها المسؤول مرة واحدة قبل نشر الرابط (رابط المشروع + anon key)
+const SU=()=>(SERVER.url||CFG.url||'').replace(/\/$/,''),SK=()=>SERVER.key||CFG.key||'',em=u=>u+'@hse.app';
+const RANK={'المدير العام':4,'رئيس القسم':3,'السنيور':2,'المشرف':1},JOBS=[...Object.keys(RANK),'فني سلامة','مسؤول مزرعة','عامل','طبيب / ممرض','أخرى'];
+let SESS=null,ME=null,PROF=[],PEND=0,NEWR=false,LM='in',LASTOK=0,FEEDU='',syncing=false;
+const rank=j=>RANK[j]||0,canEdit=()=>!!ME&&ME.active&&rank(ME.job)>=1,canUsers=()=>!!ME&&ME.active&&rank(ME.job)>=3,who=()=>ME?`${ME.name} — ${ME.job}`:'—';
+const fmtT=t=>new Date(t).toLocaleString('ar-EG',{dateStyle:'medium',timeStyle:'medium'});
+const aud=r=>{const h=r.h||[],c=h[0],l=h[h.length-1];if(!c)return '';return `<div class="meta" style="margin-top:6px;border-top:1px dashed var(--line);padding-top:5px;font-size:12px"><span>➕ أُضيف بواسطة <b>${esc(c.by)}</b> — ${fmtT(c.t)}</span>${h.length>1?`<span>✏️ آخر تغيير بواسطة <b>${esc(l.by)}</b> — ${fmtT(l.t)} (${esc(l.s)})</span>`:''}${!canEdit()&&canEditRec(r)?`<span style="color:var(--orange)">⏳ متاح لك التعديل ${editLeft(r)} دقيقة (بعدها للمشرف فما فوق)</span>`:''}</div>`;};
+const updWho=()=>{$('who').textContent=ME?'👤 '+ME.name+' — '+ME.job:'';};
+const msg=t=>{const e=$('l_m');if(e)e.textContent=t;else toast(t,1);};
+const pendingN=()=>DB.items.filter(x=>x.updated!==x._su).length+DB.del.filter(d=>!d.sent).length;
+function updSync(){const n=pendingN(),e=$('syncst');if(!e)return;e.textContent=!SU()?'⚙️ الخادم غير مضبوط':!ME?'':!navigator.onLine?`📴 بدون إنترنت — ${n} بانتظار الرفع`:n?`⏳ ${n} بانتظار الرفع`:LASTOK?'☁️ متزامن '+new Date(LASTOK).toLocaleTimeString('ar-EG'):'☁️ …';}
+function setSess(j){SESS={access_token:j.access_token,refresh_token:j.refresh_token,uid:(j.user&&j.user.id)||(SESS&&SESS.uid)};localStorage.setItem('sb',JSON.stringify(SESS));}
+async function refresh(){if(!SESS||!SESS.refresh_token)return false;try{const r=await fetch(SU()+'/auth/v1/token?grant_type=refresh_token',{method:'POST',headers:{apikey:SK(),'Content-Type':'application/json'},body:JSON.stringify({refresh_token:SESS.refresh_token})});if(!r.ok){if([400,401,403].includes(r.status)){SESS=null;localStorage.removeItem('sb');}return false;}setSess(await r.json());return true;}catch(e){return false;}}
+async function api(path,opt={}){const go=()=>{const h={apikey:SK(),'Content-Type':'application/json'};if(SESS)h.Authorization='Bearer '+SESS.access_token;else if(!SK().startsWith('sb_'))h.Authorization='Bearer '+SK();return fetch(SU()+path,{...opt,headers:{...h,...(opt.headers||{})}});};let r=await go();if(r.status===401&&SESS&&await refresh())r=await go();return r;}
+/* الدخول */
+function showLogin(m){ME=null;SESS=null;localStorage.removeItem('sb');localStorage.removeItem('me');updWho();$('nav').innerHTML='';$('main').innerHTML='';$('login').style.display='flex';const up=LM==='up';
+ $('lbody').innerHTML=`<div class="row"><button class="btn s ${up?'':'p'}" onclick="LM='in';showLogin()">دخول</button><button class="btn s ${up?'p':''}" onclick="LM='up';showLogin()">حساب جديد</button></div>`+(up?'<div class="f"><label>الاسم بالكامل</label><input id="l_n"></div>':'')+
+ `<div class="f"><label>اسم المستخدم (حروف إنجليزية وأرقام)</label><input id="l_u" autocapitalize="off" autocomplete="username" autocorrect="off"></div><div class="f"><label>الوظيفة الحالية</label><select id="l_j">${JOBS.map(j=>`<option ${j===(localStorage.getItem('lj')||'')?'selected':''}>${j}</option>`).join('')}</select></div><div class="f"><label>كلمة السر${up?' (6 أحرف على الأقل)':''}</label><input id="l_p" type="password" autocomplete="${up?'new-password':'current-password'}" ${up?'':'onkeydown="if(event.key===\'Enter\')doLogin()"'}></div>`+
+ (up?'<div class="f"><label>تأكيد كلمة السر</label><input id="l_p2" type="password"></div><button class="btn p" style="width:100%" onclick="doSignup()">إنشاء الحساب</button><p style="font-size:12px;color:var(--mut)">اختر وظيفتك الحالية. الحساب الجديد يُراجَع ويُعتمد من المدير، وبعدها تدخل دائمًا بالاسم والوظيفة وكلمة السر. (أول حساب في النظام يصبح المدير العام).</p>':'<button class="btn p" style="width:100%" onclick="doLogin()">دخول</button>')+
+ `<p id="l_m" style="color:#b33;font-size:13px">${m||''}</p>`+(SU()?(SERVER.url?'':'<p style="font-size:12px"><a href="#" onclick="CFG.url=\'\';CFG.key=\'\';saveCfg();showLogin();return false">تغيير الخادم</a></p>'):`<details open><summary style="font-size:13px">⚙️ إعداد الخادم (للمسؤول)</summary><div class="f"><label>رابط المشروع</label><input id="c_u" value="${esc(CFG.url||'')}"></div><div class="f"><label>المفتاح (anon key)</label><input id="c_k" value="${esc(CFG.key||'')}"></div><button class="btn" onclick="saveSrv()">حفظ</button></details>`);}
+function saveSrv(){CFG.url=$('c_u').value.trim().replace(/\/$/,'');CFG.key=$('c_k').value.trim();saveCfg();showLogin('✅ تم حفظ إعداد الخادم. انسخ «رابط الفريق» وأرسله للزملاء (لا حاجة لإرسال أي ملف):<br><input readonly value="'+teamLink()+'" onclick="this.select()" style="width:100%;margin:6px 0"><button class="btn s p" onclick="copyLink()">نسخ</button> <button class="btn s" onclick="shareLink()">مشاركة</button>');}
+function showPending(){$('login').style.display='flex';$('lbody').innerHTML=`<h3>⏳ حسابك بانتظار الاعتماد</h3><p>${esc(ME.name)} — سجّلت وظيفتك «${esc(ME.req||'')}». سيراجعها المدير ويعتمدها، ثم تدخل بالاسم والوظيفة وكلمة السر. جرّب التحديث بعد قليل.</p><div class="row"><button class="btn p" onclick="enter()">🔄 تحديث الحالة</button><button class="btn" onclick="showLogin()">خروج</button></div>`;}
+async function enter(){try{const r=await api('/rest/v1/profiles?id=eq.'+SESS.uid+'&select=*'),p=(await r.json())[0];if(!p){msg('الحساب غير مكتمل');return;}
+  if(window.LJOB&&p.active&&p.job!==window.LJOB){const j=p.job;SESS=null;localStorage.removeItem('sb');window.LJOB=null;msg('الوظيفة المسجّلة لحسابك هي «'+j+'» — اخترها من القائمة ثم ادخل');return;}window.LJOB=null;ME={id:p.id,u:p.username,name:p.name,job:p.job,active:p.active,req:p.req_job};localStorage.setItem('me',JSON.stringify(ME));if(!p.active){showPending();return;}
+  $('login').style.display='none';renderBar();render(true);sync(1);}catch(e){msg('تعذّر الاتصال بالخادم');}}
+async function doLogin(){if(!SU()){msg('الخادم غير مضبوط — راجع المسؤول');return;}window.LJOB=$('l_j').value;localStorage.setItem('lj',window.LJOB);const u=$('l_u').value.trim().toLowerCase(),p=$('l_p').value;
+ try{const r=await fetch(SU()+'/auth/v1/token?grant_type=password',{method:'POST',headers:{apikey:SK(),'Content-Type':'application/json'},body:JSON.stringify({email:em(u),password:p})});if(!r.ok){msg('اسم المستخدم أو كلمة السر غير صحيحة');return;}setSess(await r.json());await enter();}
+ catch(e){msg('لا يوجد اتصال — الدخول لأول مرة على الجهاز يحتاج إنترنت');}}
+async function doSignup(){if(!SU()){msg('الخادم غير مضبوط');return;}const n=$('l_n').value.trim(),u=$('l_u').value.trim().toLowerCase(),p=$('l_p').value;
+ if(!n||!/^[a-z0-9._-]{3,}$/.test(u)||p.length<6||p!==$('l_p2').value){msg('أكمل: الاسم، اسم مستخدم إنجليزي/أرقام (3 أحرف+)، وكلمة سر 6+ متطابقة');return;}
+ try{const r=await fetch(SU()+'/auth/v1/signup',{method:'POST',headers:{apikey:SK(),'Content-Type':'application/json'},body:JSON.stringify({email:em(u),password:p,data:{name:n,job:$('l_j').value}})}),j=await r.json();
+  if(!r.ok){msg(j.msg||j.error_description||'تعذّر إنشاء الحساب — قد يكون الاسم مستخدمًا');return;}if(!j.access_token){msg('المسؤول لم يعطّل «تأكيد البريد» في Supabase');return;}setSess(j);await enter();}catch(e){msg('تعذّر الاتصال بالخادم');}}
 
-function drillDown(titleTxt,list){
- $('mbox').innerHTML=`<h2>📋 ${esc(titleTxt)} (${list.length})</h2>
- ${list.map(r=>`<div class="card" style="padding:9px"><div class="ct">${esc(title(r))}</div><div class="chips"><span class="chip p">📍 ${esc(place(r))}</span>${badge(r).map(b=>`<span class="bd ${b[0]}">${esc(b[1])}</span>`).join('')}${r.date?`<span class="chip">${r.date} ${r.time||''}</span>`:''}</div><div class="meta">${details(r).slice(0,4).map(x=>`<span><b>${esc(x[0])}:</b> ${esc(x[1])}</span>`).join('')}</div><div class="act"><button class="btn s" onclick="closeM();go('${r.type}')">فتح القسم ↗</button><button class="btn s" onclick="hist('${r.id}')">🕘 التاريخ</button></div></div>`).join('')||'<div class="empty">لا توجد سجلات</div>'}
- <button class="btn" onclick="closeM()">إغلاق</button>`;
- $('modal').classList.add('on');
-}
-const drillType=(t,fn,lbl)=>drillDown(lbl,items(t).filter(fn||(()=>true)));
-
-function farmsList(){
- const m=new Map();
- DB.items.forEach(r=>{if(r.st&&r.fm!==''){const si=r.site||'الواحات';m.set(si+'|'+r.st+'|'+r.fm,{site:si,st:r.st,fm:String(r.fm)});}});
- return [...m.values()].filter(f=>inScope({site:f.site,st:f.st,fm:f.fm,hs:''},{site:LOC.site,st:LOC.st,fm:LOC.fm,hs:''})).sort((a,b)=>a.site.localeCompare(b.site)||Object.keys(SECT).indexOf(a.st)-Object.keys(SECT).indexOf(b.st)||a.fm-b.fm);
-}
-
-function pageHome(){
- const fl=farmsList(),s=stats(LOC);
- const overItems=[...items('note'),...items('near')].filter(x=>x.status!=='closed'&&getSLA(x)?.over);
- let h=overItems.length?`<div class="alert-bar" style="cursor:pointer" onclick="drillDown('تنبيهات متأخرة عن المدة المحددة',items('note').concat(items('near')).filter(x=>x.status!=='closed'&&getSLA(x)?.over))">🚨 <b>تنبيه عاجل:</b> يوجد <b>${overItems.length}</b> بند (ملاحظة / حادث وشيك) تجاوز المهلة الزمنية المحددة! اضغط هنا لعرض التفاصيل فوراً.</div>`:'';
-
- if(hasFarm()){
-  const extDiff=s.stdExt?(s.ext.n-s.stdExt):0;
-  h+=`<h2>📍 ${esc(scopeName(LOC))} ${s.cycle?`<span class="chip p">دورة: ${esc(s.cycle)}</span>`:''} ${s.age?`<span class="chip">عمر القطيع: ${esc(s.age)} يوم</span>`:''}</h2>
-  <div class="tiles">
-   ${tile('الحالة الفعلية',OPS[s.ops]||'—','var(--navy)',"go('farm')")}
-   ${tile('العدد القياسي للطفايات',s.stdExt||'غير محدد','var(--navy)',"go('farm')")}
-   ${tile('الطفايات الحالية',s.ext.n+(s.stdExt?` (${extDiff>=0?'+':''}${extDiff})`:''),extDiff<0?'var(--red)':'var(--green)',"drillType('ext',null,'كل الطفايات')")}
-   ${tile('طفايات سليمة',s.ext.ok,'var(--green)',"drillType('ext',x=>(x.cond||'ok')==='ok','طفايات سليمة')")}
-   ${tile('طفايات صيانة/تالفة',s.ext.maint+s.ext.bad,'var(--red)',"drillType('ext',x=>x.cond==='maint'||x.cond==='bad','طفايات صيانة وتالفة')")}
-   ${tile('منتهية الصلاحية',s.expired,'var(--red)',"drillType('ext',x=>x.exp&&x.exp<td(),'طفايات منتهية الصلاحية')")}
-   ${tile('شبكة الحريق (سليمة)',`${s.fire.ok}/${s.fire.n}`,'var(--green)',"drillType('fire',null,'شبكة الحريق')")}
-   ${tile('عدم مطابقة مفتوحة',s.nc,'var(--red)',"drillType('note',x=>x.status!=='closed'&&x.kind!=='good','عدم مطابقة مفتوحة')")}
-   ${tile('حوادث وشيكة مفتوحة',s.near,'var(--orange)',"drillType('near',x=>x.status!=='closed','حوادث وشيكة قيد التنفيذ')")}
-   ${tile('صيانات مفتوحة',s.maintOpen,'var(--orange)',"drillType('maint',x=>x.status!=='closed','صيانات تحت الإصلاح')")}
-   ${tile('مخاطر حرجة',s.riskCrit,'var(--red)',"drillType('risk',x=>sc(x)>=15,'مخاطر حرجة')")}
-   ${tile('آخر مرور',s.last||'لا يوجد','var(--navy)',"go('round')")}
-  </div>`;
- }else{
-  h+=`<h2>📊 لوحة المؤشرات والأداء — ${esc(scopeName(LOC))}</h2>
-  <div class="tiles">
-   ${tile('المزارع المسجلة',fl.length,'var(--navy)')}
-   ${tile('إجمالي الطفايات',s.ext.n,'var(--navy)',"drillType('ext',null,'كل الطفايات')")}
-   ${tile('طفايات صيانة/تالفة',s.ext.maint+s.ext.bad,'var(--red)',"drillType('ext',x=>x.cond==='maint'||x.cond==='bad','طفايات تحتاج صيانة')")}
-   ${tile('منتهية الصلاحية',s.expired,'var(--red)',"drillType('ext',x=>x.exp&&x.exp<td(),'طفايات منتهية الصلاحية')")}
-   ${tile('عدم مطابقة مفتوحة',s.nc,'var(--red)',"drillType('note',x=>x.status!=='closed'&&x.kind!=='good','عدم مطابقة مفتوحة')")}
-   ${tile('حوادث وشيكة مفتوحة',s.near,'var(--orange)',"drillType('near',x=>x.status!=='closed','حوادث وشيكة قيد التنفيذ')")}
-   ${tile('الحوادث المسجلة',s.inc,'var(--red)',"drillType('incident',null,'سجل الحوادث')")}
-   ${tile('مخاطر حرجة',s.riskCrit,'var(--red)',"drillType('risk',x=>sc(x)>=15,'مخاطر حرجة')")}
-  </div>`;
- }
-
- const totRisk=(s.riskCrit+s.riskMed+s.riskLow)||1;
- const pCrit=Math.round(s.riskCrit/totRisk*100),pMed=Math.round(s.riskMed/totRisk*100),pLow=Math.round(s.riskLow/totRisk*100);
- const kpiExt=s.ext.n?Math.round(s.ext.ok/s.ext.n*100):100;
- const kpiFire=s.fire.n?Math.round(s.fire.ok/s.fire.n*100):100;
- const allNotes=items('note').filter(x=>x.kind!=='good');
- const kpiNc=allNotes.length?Math.round(allNotes.filter(x=>x.status==='closed').length/allNotes.length*100):100;
-
- const mMap={};
- items('maint').forEach(m=>{const k=m.asset_name||'غير محدد';mMap[k]=(mMap[k]||0)+1;});
- const mTop=Object.entries(mMap).sort((a,b)=>b[1]-a[1]).slice(0,5);
- const maxM=mTop[0]?mTop[0][1]:1;
-
- h+=`<div class="charts">
-  <div class="cbox"><h3>🎯 توزيع درجات الخطورة (اضغط للتفاصيل)</h3>
-   <div class="donut-wrap">
-    <div class="donut" style="background:conic-gradient(var(--red) 0% ${pCrit}%,var(--orange) ${pCrit}% ${pCrit+pMed}%,var(--green) ${pCrit+pMed}% 100%)"></div>
-    <div class="leg">
-     <div onclick="drillType('risk',x=>sc(x)>=15,'مخاطر حرجة (≥15)')"><i style="background:var(--red)"></i> حرجة (≥15): <b>${s.riskCrit}</b> (${pCrit}%)</div>
-     <div onclick="drillType('risk',x=>sc(x)>=8&&sc(x)<15,'مخاطر متوسطة (8-14)')"><i style="background:var(--orange)"></i> متوسطة (8-14): <b>${s.riskMed}</b> (${pMed}%)</div>
-     <div onclick="drillType('risk',x=>sc(x)<8,'مخاطر مقبولة (<8)')"><i style="background:var(--green)"></i> مقبولة (<8): <b>${s.riskLow}</b> (${pLow}%)</div>
-    </div>
-   </div>
-  </div>
-  <div class="cbox"><h3>📈 معايير الأداء والسلامة (KPIs)</h3>
-   <div class="bbar" onclick="drillType('ext',null,'جاهزية الطفايات')"><span>جاهزية الطفايات</span><div class="btrack"><div class="bfill" style="width:${kpiExt}%;background:var(--green)"></div></div><div class="bval">${kpiExt}%</div></div>
-   <div class="bbar" onclick="drillType('fire',null,'جاهزية شبكة الحريق')"><span>شبكة الحريق</span><div class="btrack"><div class="bfill" style="width:${kpiFire}%;background:var(--green)"></div></div><div class="bval">${kpiFire}%</div></div>
-   <div class="bbar" onclick="drillType('note',null,'إغلاق عدم المطابقة')"><span>إغلاق الملاحظات</span><div class="btrack"><div class="bfill" style="width:${kpiNc}%;background:var(--orange)"></div></div><div class="bval">${kpiNc}%</div></div>
-  </div>
-  <div class="cbox"><h3>🔧 أكثر البنود تكراراً في الصيانة (السبب الجذري)</h3>
-   ${mTop.length?mTop.map(([nm,cnt])=>{
-    const col=cnt>=3?'var(--red)':cnt===2?'var(--orange)':'#d4a017';
-    return `<div class="bbar" onclick="drillDown('سجل صيانات: ${esc(nm)}',items('maint').filter(x=>x.asset_name==='${esc(nm)}'))"><span title="${esc(nm)}">${esc(nm)}</span><div class="btrack"><div class="bfill" style="width:${Math.round(cnt/maxM*100)}%;background:${col}"></div></div><div class="bval" style="color:${col}">${cnt} مرة</div></div>`;
-   }).join(''):'<div class="empty" style="padding:12px">لا توجد صيانات مسجلة بعد</div>'}
-  </div>
- </div>`;
-
- h+=`<h2 style="font-size:16px">🏭 حالة المزارع المسجلة</h2><div class="wrap"><table><tr><th>الموقع</th><th>القطاع</th><th>المزرعة</th><th>الحالة / الدورة</th><th>طفايات (فعلي/قياسي)</th><th>الشبكة</th><th>عدم مطابقة</th><th>آخر مرور</th></tr>
- ${fl.map(f=>{const st=stats({site:f.site,st:f.st,fm:f.fm,hs:''});return `<tr class="k" onclick="setLoc('${esc(f.site)}','${f.st}','${f.fm}')"><td>${esc(f.site)}</td><td>${SECT[f.st]}</td><td><b>${fmName(f.fm)}</b></td><td>${OPS[st.ops]||'—'}${st.cycle?' · د:'+esc(st.cycle):''}</td><td>${tri(st.ext)}${st.stdExt?' / <b>'+st.stdExt+'</b>':''}</td><td>${tri(st.fire)}</td><td style="color:${st.nc?'var(--red)':'inherit'}">${st.nc}</td><td>${st.last||'<span style="color:var(--red)">لا مرور</span>'}</td></tr>`;}).join('')||'<tr><td colspan="8" class="empty">لا توجد بيانات بعد</td></tr>'}</table></div>`;
- return h;
-}
-function setLoc(site,st,fm){LOC={site,st,fm,hs:''};localStorage.setItem('loc',JSON.stringify(LOC));render(true);}
-
-/* ---------- خريطة المزرعة التفاعلية المرقمة ---------- */
+/* المستخدمون (اعتماد الحسابات وتحديد الوظائف) */
+function pageUsers(){if(!canUsers())return '<div class="empty">غير مصرّح</div>';loadProf();return '<div class="empty">جارٍ التحميل…</div>';}
+async function loadProf(){try{const r=await api('/rest/v1/profiles?select=*&order=created_at.asc');if(r.ok){PROF=await r.json();if(PAGE==='users')$('main').innerHTML=usersHTML();}}catch(e){if(PAGE==='users')$('main').innerHTML='<div class="empty">لا يوجد اتصال بالخادم</div>';}}
+function usersHTML(){const us=PROF.slice().sort((a,b)=>(a.active-b.active)||rank(b.job)-rank(a.job));return `<div class="row"><h2 style="margin:0;flex:1">👥 المستخدمون (${us.length})</h2></div><div class="wrap"><table><tr><th>الاسم</th><th>اسم المستخدم</th><th>الوظيفة</th><th>الصلاحية</th><th>الهاتف</th><th>الحالة</th><th></th></tr>${us.map(u=>`<tr style="${u.active?'':'background:#fff8e6'}"><td><b>${esc(u.name)}</b></td><td>${esc(u.username)}</td><td>${esc(u.job)}${u.job==='قيد الاعتماد'&&u.req_job?' <small>(طلب: '+esc(u.req_job)+')</small>':''}</td><td>${u.active?(rank(u.job)>=1?'مراقبة وتعديل':'إضافة فقط'):'—'}</td><td>${esc(u.phone||'')}</td><td>${u.active?'<span class="bd g">نشط</span>':'<span class="bd a">بانتظار الاعتماد / موقوف</span>'}</td><td>${rank(u.job)<=rank(ME.job)&&u.id!==ME.id?`<button class="btn s ${u.active?'':'p'}" onclick="openUser('${u.id}')">${u.active?'✏️ تعديل':'✔ اعتماد'}</button>`:''}</td></tr>`).join('')}</table></div><p style="font-size:13px;color:var(--mut)">الحساب الجديد يظهر هنا «بانتظار الاعتماد»؛ اضغط اعتماد وحدّد وظيفته. المدير العام / رئيس القسم / السنيور / المشرف: مراقبة وتعديل. باقي الوظائف: إضافة بيانات ومرور يومي وملاحظات فقط. هذه القواعد مفروضة على الخادم أيضًا.</p>`;}
+function openUser(id){const u=PROF.find(x=>x.id===id);$('mbox').innerHTML=`<h2>${u.active?'تعديل':'اعتماد'} — ${esc(u.name)}</h2><div class="grid"><div class="f"><label>الاسم</label><input id="u_n" value="${esc(u.name)}"></div><div class="f"><label>الهاتف</label><input id="u_t" value="${esc(u.phone||'')}"></div>
+ <div class="f"><label>الوظيفة *</label><select id="u_j">${JOBS.filter(j=>rank(j)<=rank(ME.job)).map(j=>`<option ${(u.job===j||(u.job==='قيد الاعتماد'&&u.req_job===j))?'selected':''}>${j}</option>`).join('')}</select></div><div class="f"><label>الحالة</label><select id="u_a"><option value="1" selected>نشط</option><option value="0">موقوف</option></select></div></div><div class="row"><button class="btn p" onclick="saveUser('${id}')">💾 حفظ</button><button class="btn" onclick="closeM()">إلغاء</button></div>`;$('modal').classList.add('on');}
+async function saveUser(id){const r=await api('/rest/v1/profiles?id=eq.'+id,{method:'PATCH',headers:{Prefer:'return=minimal'},body:JSON.stringify({name:$('u_n').value.trim(),phone:$('u_t').value.trim()||null,job:$('u_j').value,active:$('u_a').value==='1'})});
+ if(!r.ok){toast('رفض الخادم التعديل: '+(await r.text()).slice(0,80),1);return;}closeM();toast('تم الحفظ');loadProf();}
+function openMe(){if(!ME)return;$('mbox').innerHTML=`<h2>حسابي</h2><div class="card"><b>${esc(ME.name)}</b><br>الوظيفة: ${esc(ME.job)} — ${canEdit()?'مراقبة وتعديل':'إضافة فقط'}<br>اسم المستخدم: ${esc(ME.u)}</div><h3>تغيير كلمة السر</h3><div class="f"><label>الحالية</label><input id="m_o" type="password"></div><div class="f"><label>الجديدة (6 أحرف على الأقل)</label><input id="m_n" type="password"></div><div class="row"><button class="btn p" onclick="chgPw()">حفظ</button><button class="btn" onclick="closeM()">إغلاق</button></div>`;$('modal').classList.add('on');}
+async function chgPw(){const n=$('m_n').value;if(n.length<6){toast('كلمة السر الجديدة قصيرة',1);return;}const v=await fetch(SU()+'/auth/v1/token?grant_type=password',{method:'POST',headers:{apikey:SK(),'Content-Type':'application/json'},body:JSON.stringify({email:em(ME.u),password:$('m_o').value})});if(!v.ok){toast('كلمة السر الحالية غير صحيحة',1);return;}setSess(await v.json());
+ const r=await api('/auth/v1/user',{method:'PUT',body:JSON.stringify({password:n})});toast(r.ok?'تم تغيير كلمة السر':'تعذّر التغيير',!r.ok);if(r.ok)closeM();}
+function pageSettings(){return `<h2>⚙️ الإعدادات</h2><div class="card"><p>👤 <b>${esc(ME.name)}</b> — ${esc(ME.job)} — ${canEdit()?'صلاحية: مراقبة وتعديل':'صلاحية: إضافة فقط'}</p><div class="row"><button class="btn" onclick="openMe()">🔑 تغيير كلمة السر</button>${canEdit()?'<button class="btn" onclick="backup()">⬇️ نسخة احتياطية</button>':''}<button class="btn o" onclick="sync(1)">🔄 مزامنة الآن</button></div></div>
+ ${canUsers()?`<div class="card"><h3>🔗 رابط الفريق</h3><p style="font-size:13px;color:var(--mut)">أرسل هذا الرابط فقط. كل زميل يفتحه، ينشئ حسابه (الاسم + الوظيفة + كلمة السر) وتعتمده أنت، ثم يدخل منه دائمًا.${location.protocol==='file:'?' <b style="color:var(--red)">تنبيه: أنت تفتح الملف من الجهاز؛ افتح الرابط المستضاف (https) ثم انسخ الرابط من هنا.</b>':''}</p><input readonly value="${esc(teamLink())}" onclick="this.select()" style="width:100%"><div class="row" style="margin-top:8px"><button class="btn p s" onclick="copyLink()">نسخ</button><button class="btn s" onclick="shareLink()">مشاركة</button></div></div>`:''}${canEdit()?`<div class="card"><h3>📥 استيراد حصر الطفايات وشبكة الحريق من ملف</h3><p style="font-size:13px;color:var(--mut)">اختر ملف الاستيراد (JSON) المجهّز من شيت Excel. سيظهر ملخص للمراجعة قبل التأكيد، ويمكن التراجع عن الدفعة كلها لاحقًا.</p><input type="file" accept=".json" onchange="impPick(this)"><div id="imp_box"></div>${impBatches()}</div>`:''}<div class="card"><h3>البيانات موحّدة لكل الفريق</h3><p style="font-size:13px;color:var(--mut)">كل ما يُسجَّل يُحفظ على الخادم المشترك ويظهر لكل الزملاء خلال ثوانٍ. وإذا انقطع الإنترنت تستمر في العمل، وكل ما سجّلته يُرفع تلقائيًا عند عودته (عدده ظاهر أعلى الشاشة).</p></div>`;}
+/* نشاط الفريق: شغل كل واحد واضح قدام الباقي */
+function pageFeed(){const ev=[];DB.items.forEach(r=>(r.h||[]).forEach(x=>ev.push({t:x.t,by:x.by,s:x.s,r})));ev.sort((a,b)=>b.t-a.t);const names=[...new Set(ev.map(e=>e.by))],rows=ev.filter(e=>(!FEEDU||e.by===FEEDU)&&inScope(e.r)).slice(0,150);
+ return `<div class="row"><h2 style="margin:0;flex:1">📰 نشاط الفريق — ${esc(scopeName(LOC))}</h2><select onchange="FEEDU=this.value;render()"><option value="">كل الزملاء</option>${names.map(n=>`<option ${n===FEEDU?'selected':''}>${esc(n)}</option>`).join('')}</select></div>${rows.map(e=>`<div class="card"><div class="meta"><span><b>${esc(e.by)}</b> — ${fmtT(e.t)}</span><span>${esc(e.s)} ← ${esc(TY[e.r.type].l)}: ${esc(title(e.r))}</span><span class="chip p" style="width:fit-content">📍 ${esc(place(e.r))}</span></div></div>`).join('')||'<div class="empty">لا يوجد نشاط</div>'}`;}
+/* المزامنة: سحب أولًا ثم رفع، وتعارض يُسجَّل في السجل */
+function pageRefresh(){const m=$('modal').classList.contains('on');if(m||PAGE==='farm'||PAGE==='round'){NEWR=true;if(!m&&!$('updbar'))$('main').insertAdjacentHTML('afterbegin','<div id="updbar" class="banner" style="cursor:pointer;text-align:center" onclick="render()">🔄 وصلت تحديثات جديدة من الزملاء — اضغط للتحديث (احفظ ما كتبته أولًا)</div>');}else{NEWR=false;render();}}
+async function sync(manual){if(!SU()||!SESS||!ME||syncing){updSync();return;}if(!navigator.onLine){updSync();if(manual)toast('لا يوجد إنترنت — التعديلات محفوظة وستُرفع تلقائيًا',1);return;}
+ syncing=true;let got=0,others=0;
+ try{const pr=await api('/rest/v1/profiles?id=eq.'+SESS.uid+'&select=*');if(!SESS){syncing=false;showLogin('انتهت الجلسة — سجّل الدخول مرة أخرى');return;}
+  if(pr.ok){const p=(await pr.json())[0];if(p){const was=ME.job;ME={...ME,job:p.job,name:p.name,active:p.active};localStorage.setItem('me',JSON.stringify(ME));if(!p.active){syncing=false;showPending();return;}if(was!==p.job)render(true);}}
+  let cur=CFG.cursor||0;for(;;){const r=await api(`/rest/v1/hse_records?srv=gt.${cur?cur-5000000:0}&order=srv.asc&limit=500&select=id,data,updated,deleted,srv`);if(!r.ok)throw new Error('pull '+r.status);const rows=await r.json();
+   for(const w of rows){cur=Math.max(cur,w.srv);const idx=DB.items.findIndex(x=>x.id===w.id),l=idx>=0?DB.items[idx]:null;
+    if(w.deleted){if(l){DB.items.splice(idx,1);got++;}if(!DB.del.some(d=>d.id===w.id))DB.del.push({id:w.id,updated:w.updated,sent:true});continue;}
+    if(l&&w.updated===l.updated){l._sv=w.srv;l._su=w.updated;continue;}
+    const d={...w.data,_sv:w.srv,_su:w.updated};
+    if(l&&l.updated!==l._su){ if(w.updated!==l._su){l.h=[...(l.h||[]),{t:Date.now(),by:'النظام',s:'تعارض: عدّل '+(w.data.by||'زميل')+' نفس السجل ('+fmtT(w.updated)+') — اعتُمد تعديلك الأحدث وسُجّل تعديله هنا'}];l.updated=Date.now();} l._su=w.updated;continue;}
+    if(idx>=0)DB.items[idx]=d;else DB.items.push(d);got++;if((w.data.by||'')!==who())others++;}
+   if(rows.length<500)break;}
+  CFG.cursor=cur;saveCfg();
+  const push=[],mark=[];DB.items.forEach(x=>{if(x.type!=='user'&&x.updated!==x._su){const d={...x};delete d._su;delete d._sv;push.push({id:x.id,data:d,updated:x.updated,deleted:false});mark.push([x,x.updated]);}});
+  const dels=DB.del.filter(d=>!d.sent);dels.forEach(d=>push.push({id:d.id,data:{},updated:d.updated,deleted:true}));
+  for(let i=0;i<push.length;i+=100){const r=await api('/rest/v1/hse_records',{method:'POST',headers:{Prefer:'resolution=merge-duplicates,return=minimal'},body:JSON.stringify(push.slice(i,i+100))});if(!r.ok)throw new Error('push '+r.status+' '+(await r.text()).slice(0,100));}
+  mark.forEach(([x,u])=>{if(x.updated===u)x._su=u;});dels.forEach(d=>d.sent=true);
+  if(canUsers()){const r=await api('/rest/v1/profiles?active=eq.false&select=id');if(r.ok){const n=(await r.json()).length;if(n!==PEND){PEND=n;const b=[...$('nav').children].find(x=>x.textContent.includes('المستخدمون'));if(b)b.textContent='👥 المستخدمون'+(n?' ('+n+')':'');}}}
+  await kvSet('db',DB);LASTOK=Date.now();updSync();
+  if(got){if(others)toast('📥 وصل '+others+' تحديث من الزملاء');pageRefresh();}else if(manual)toast('تمت المزامنة'+(push.length?' — رُفع '+push.length:''));}
+ catch(e){console.error(e);updSync();if(manual)toast('تعذّرت المزامنة — '+(e.message||'').slice(0,60),1);}syncing=false;}
+let LOOP=false;function startLoop(){if(LOOP)return;LOOP=true;setInterval(()=>{if(!document.hidden&&navigator.onLine)sync();},12000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync();});window.addEventListener('online',()=>sync());window.addEventListener('offline',updSync);window.addEventListener('beforeunload',e=>{if(ME&&pendingN()>0){e.preventDefault();e.returnValue='';}});}
+/* ---------- رابط الفريق (الإعداد يُحمل داخل الرابط) + حماية من فقد البيانات ---------- */
+const teamLink=()=>location.href.split('#')[0]+'#cfg='+btoa(unescape(encodeURIComponent(JSON.stringify({u:SU(),k:SK()}))));
+function copyLink(){const l=teamLink();(navigator.clipboard?navigator.clipboard.writeText(l):Promise.reject()).then(()=>toast('تم نسخ رابط الفريق')).catch(()=>{const i=document.querySelector('input[readonly]');if(i){i.select();document.execCommand('copy');toast('تم النسخ');}});}
+function shareLink(){if(navigator.share)navigator.share({title:'Safety Cairo 3A',url:teamLink()}).catch(()=>{});else copyLink();}
+async function logout(){if(pendingN()>0){await sync();if(pendingN()>0&&!confirm('⚠️ لديك '+pendingN()+' تعديل لم يُرفع للخادم بعد. لو خرجت الآن ثم مُسحت بيانات المتصفح ستفقدها. هل تريد الخروج؟'))return;}showLogin();}
+/* ---------- نافذة التعديل المفتوحة (ساعة) ثم المشرفون فما فوق ---------- */
+const WIN=3600000,DENY='التعديل متاح لأي مستخدم خلال أول ساعة من إضافة السجل، وبعدها للمشرف ومن فوقه فقط';
+const created=r=>(r&&r.h&&r.h[0]&&r.h[0].t)||0,editLeft=r=>Math.max(0,Math.ceil((created(r)+WIN-Date.now())/60000));
+const canEditRec=r=>!!r&&(canEdit()||(!!ME&&ME.active&&created(r)>0&&Date.now()-created(r)<WIN));
+const isMine=r=>!!r&&!!ME&&((r.h&&r.h[0]&&r.h[0].by)||'').startsWith(ME.name+' —');
+const canDelRec=r=>!!r&&(canEdit()||(isMine(r)&&canEditRec(r)));
+const DENYDEL='الحذف متاح للمشرف ومن فوقه، أو لمن أضاف السجل خلال أول ساعة';
+/* ---------- لوحة المؤشرات: حالات عدم المطابقة + تقرير شبكة الحريق ---------- */
+const stC=r=>r.cond||'ok',lastD=a=>a.map(r=>r.chk||r.test||'').sort().pop()||'—';
+function ncSection(){const rs=items('note').filter(r=>r.status!=='closed'&&r.kind!=='good').sort((a,b)=>(a.date||'').localeCompare(b.date||'')),age=r=>Math.max(0,Math.floor((Date.now()-new Date(r.date||Date.now()))/864e5));
+ return `<h2 style="font-size:17px;margin-top:20px">⚠️ حالات عدم المطابقة المفتوحة (${rs.length}) — ${esc(scopeName(LOC))}</h2><div class="tiles">${Object.entries(SECT).map(([k,l])=>{const n=rs.filter(r=>r.st===k).length;return tile(l,n,n?'var(--red)':'');}).join('')}</div>`+
+ (rs.length?`<div class="wrap"><table><tr><th>التاريخ</th><th>منذ</th><th>المكان</th><th>النوع</th><th>العنصر / الوصف</th><th>سجّلها</th></tr>${rs.slice(0,60).map(r=>`<tr class="k" onclick="setLoc('${r.st}','${r.fm}');go('note')"><td>${esc(r.date||'')}</td><td style="color:${age(r)>7?'var(--red)':'inherit'}">${age(r)} يوم</td><td>${esc(place(r))}</td><td>${esc(NOTE[r.kind]||'')}</td><td>${esc(r.tgtName?r.tgtName+' ('+COND[r.from]+' ← '+COND[r.to]+') — ':'')}${esc((r.desc||'').slice(0,80))}</td><td>${esc(r.by||'')}</td></tr>`).join('')}</table></div>`:'<div class="empty">لا توجد حالات عدم مطابقة مفتوحة ✅</div>');}
+function fireSection(){const fs=items('fire'),byK=hasFarm(),g={};
+ fs.forEach(r=>{const k=byK?(FIRE[r.kind]||'—'):SECT[r.st]+' › مزرعة '+r.fm;(g[k]=g[k]||[]).push(r);});
+ const c=(a,x)=>a.filter(r=>stC(r)===x).length,n=(v,col)=>`<b style="color:${v?col:'inherit'}">${v}</b>`;
+ return `<div class="row" style="margin-top:20px"><h2 style="font-size:17px;margin:0;flex:1">🚒 تقرير شبكة الحريق (${fs.length} مكوّن) — ${esc(scopeName(LOC))}</h2>${fs.length?'<button class="btn s o" onclick="fireReport()">🖨 طباعة التقرير</button>':''}</div>`+
+ (fs.length?`<div class="wrap"><table><tr><th>${byK?'المكوّن':'القطاع › المزرعة'}</th><th>العدد</th><th>سليمة</th><th>صيانة</th><th>تالفة</th><th>متوقفة</th><th>آخر فحص / اختبار</th></tr>${Object.entries(g).map(([k,a])=>`<tr><td><b>${esc(k)}</b></td><td>${a.length}</td><td>${n(c(a,'ok'),'var(--green)')}</td><td>${n(c(a,'maint'),'var(--orange)')}</td><td>${n(c(a,'bad'),'var(--red)')}</td><td>${n(c(a,'stop'),'var(--red)')}</td><td>${lastD(a)}</td></tr>`).join('')}</table></div>`:'<div class="empty">لا توجد مكوّنات شبكة حريق مسجّلة في هذا النطاق</div>');}
+function fireReport(){const fs=items('fire').sort((a,b)=>Object.keys(SECT).indexOf(a.st)-Object.keys(SECT).indexOf(b.st)||(+a.fm-+b.fm)),g={};
+ fs.forEach(r=>{const k=SECT[r.st]+'|'+r.fm;(g[k]=g[k]||[]).push(r);});const c=(a,x)=>a.filter(r=>stC(r)===x).length;
+ const sum=Object.entries(g).map(([k,a])=>{const [s,f]=k.split('|');return `<tr><td>${esc(s)}</td><td>${fmName(f)}</td><td>${a.length}</td><td>${c(a,'ok')}</td><td>${c(a,'maint')}</td><td>${c(a,'bad')}</td><td>${c(a,'stop')}</td><td>${lastD(a)}</td></tr>`;});
+ const det=fs.map(r=>`<tr><td>${esc(SECT[r.st])}</td><td>${r.fm}</td><td>${esc(hsName(r.hs))}</td><td>${esc(FIRE[r.kind]||'')}</td><td>${esc(r.spec||'')}</td><td>${COND[stC(r)]}</td><td>${r.test||''}</td><td>${r.chk||''}</td><td>${esc(r.by||'')}${r.updated?' — '+fmtT(r.updated):''}</td></tr>`);
+ printWin('تقرير شبكة الحريق',`<h1>تقرير شبكة الحريق — ${esc(scopeName(LOC))}</h1><p>${new Date().toLocaleDateString('ar-EG')} · أعدّه: ${esc(who())} · إجمالي المكوّنات: ${fs.length}</p><h2>ملخص حسب المزرعة</h2>${rtb(['القطاع','المزرعة','العدد','سليمة','صيانة','تالفة','متوقفة','آخر فحص'],sum)}<h2>تفصيل المكوّنات</h2>${rtb(['القطاع','المزرعة','العنبر / المكان','المكوّن','المواصفات','الحالة','آخر اختبار','آخر فحص','آخر تعديل بواسطة'],det)}`);}
+/* ---------- استيراد حصر من ملف (للمشرف فما فوق) ---------- */
+let IMP=null;
+function impPick(inp){const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const d=JSON.parse(r.result);if(!d.records||!d.batch)throw 0;IMP=d;impPreview();}catch(e){toast('ملف الاستيراد غير صالح',1);}};r.readAsText(f);}
+function impPreview(){const d=IMP,done=DB.items.some(x=>x.imp===d.batch),S={},T=document.getElementById('imp_box');
+ d.records.forEach(g=>{const k=SECT[g.st]+' › '+(g.fm?fmName(g.fm):'الإدارة والأرج (مزرعة 0)');S[k]=S[k]||{ext:0,fire:0,maint:0};S[k][g.type]+=g.n;if(g.cond==='maint')S[k].maint+=g.n;});
+ const tot=d.records.reduce((a,g)=>a+g.n,0);
+ T.innerHTML=`<div class="banner" style="margin-top:10px"><b>${esc(d.source||'')}</b><br>${esc(d.note||'')}<br>إجمالي ما سيُضاف: <b>${tot}</b> سجل</div>${done?'<div class="banner" style="background:#fde4e4;border-color:var(--red)">⚠️ هذه الدفعة مستوردة من قبل. استيرادها مرة أخرى سيكرر السجلات (يمكنك التراجع عن الدفعة الأولى أدناه).</div>':''}
+ <div class="wrap"><table><tr><th>القطاع › المزرعة</th><th>طفايات</th><th>منها في الصيانة</th><th>مكوّنات الشبكة</th></tr>${Object.entries(S).map(([k,v])=>`<tr><td>${esc(k)}</td><td>${v.ext}</td><td>${v.maint}</td><td>${v.fire}</td></tr>`).join('')}</table></div><div class="row" style="margin-top:8px"><button class="btn p" onclick="impRun()">✔ تأكيد الاستيراد</button></div>`;}
+function impRun(){if(!canEdit()||!IMP)return;const d=IMP;if(DB.items.some(x=>x.imp===d.batch)&&!confirm('هذه الدفعة مستوردة من قبل — تكرارها يضاعف السجلات. متابعة؟'))return;
+ const now=Date.now(),by=who();let n=0;d.records.forEach(g=>{for(let i=0;i<g.n;i++){const o={id:g.type+'_'+now+'_'+(n++)+Math.random().toString(36).slice(2,5),type:g.type,st:g.st,fm:String(g.fm),hs:g.hs||'',kind:g.kind,cond:g.cond||'ok',imp:d.batch,updated:now,by,h:[{t:now,by,s:'استيراد من ملف: '+(d.source||'')}]};if(g.type==='ext')o.cap=g.cap||'';else o.spec=g.spec||'';DB.items.push(o);}});
+ IMP=null;persist();toast('تم استيراد '+n+' سجل');render();}
+function impBatches(){const m={};DB.items.forEach(x=>{if(x.imp)m[x.imp]=(m[x.imp]||0)+1;});const e=Object.entries(m);return e.length?`<h4>دفعات مستوردة</h4>${e.map(([b,n])=>`<div class="row"><span style="flex:1">${esc(b)} — ${n} سجل</span><button class="btn s d" onclick="impUndo('${esc(b)}')">↩ تراجع عن الدفعة</button></div>`).join('')}`:'';}
+function impUndo(b){if(!canEdit())return;const ids=DB.items.filter(x=>x.imp===b).map(x=>x.id);if(!confirm('حذف '+ids.length+' سجل تم استيرادها؟ (التعديلات اللاحقة عليها ستُحذف أيضًا)'))return;
+ DB.items=DB.items.filter(x=>x.imp!==b);const t=Date.now();ids.forEach(id=>DB.del.push({id,updated:t}));persist();toast('تم التراجع عن الدفعة');render();}
+/* ---------- مرفق صورة اختياري مع كل إضافة + «مكان آخر» ---------- */
+Object.keys(TY).forEach(k=>{if(k!=='round'&&!TY[k].f.some(x=>x[0]==='photo'))TY[k].f.push(['photo','📎 مرفق صورة (اختياري)','p']);});
+function fmName(f){return String(f)==='0'?'مكان آخر':'مزرعة '+f;}
+/* ---------- التشغيل ---------- */
+function render(barToo){if(!ME)return;updWho();if(barToo)renderBar();$('nav').innerHTML=NAV.filter(n=>n[0]!=='users'||canUsers()).map(n=>`<button class="${n[0]===PAGE?'on':''}" onclick="go('${n[0]}')">${n[1]} ${n[2]}${n[0]==='users'&&PEND?' ('+PEND+')':''}</button>`).join('');
+ $('main').innerHTML=PAGE==='home'?pageHome():PAGE==='farm'?pageFarm():PAGE==='round'?pageRound():PAGE==='report'?pageReport():PAGE==='settings'?pageSettings():PAGE==='users'?pageUsers():PAGE==='feed'?pageFeed():pageList(PAGE);}
+function go(p){PAGE=p;render();window.scrollTo(0,0);}
+(async function boot(){DB=(await kvGet('db'))||DB;DB.del=DB.del||[];try{LOC=JSON.parse(localStorage.getItem('loc'))||LOC;}catch(e){}try{CFG=JSON.parse(localStorage.getItem('cfg'))||{};}catch(e){}
+ try{const m=location.hash.match(/cfg=([^&]+)/);if(m){const c=JSON.parse(decodeURIComponent(escape(atob(decodeURIComponent(m[1])))));if(c.u&&c.k){CFG.url=c.u;CFG.key=c.k;saveCfg();}history.replaceState(null,'',location.pathname+location.search);}}catch(e){}
+ DB.items=DB.items.filter(r=>r.type!=='user');const S=JSON.parse(localStorage.getItem('sb')||'null'),M=JSON.parse(localStorage.getItem('me')||'null');if(S&&M&&SU()){SESS=S;ME=M;if(M.active){$('login').style.display='none';renderBar();render();}else showPending();}else showLogin();updSync();startLoop();sync();
+ try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist();if('serviceWorker' in navigator&&location.protocol.indexOf('http')===0)navigator.serviceWorker.register('sw.js').catch(()=>{});}catch(e){}})();
+</script></body></html>
