@@ -4,7 +4,6 @@
 <style>
 :root{--navy:#0B2545;--navy2:#12335e;--green:#2E9E5B;--orange:#F28C28;--red:#D64545;--bg:#F3F7F4;--card:#fff;--line:#dfe6ea;--mut:#5A6B7B;--side:220px}
 *{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--navy);font-size:14.5px;display:flex;min-height:100vh}
-/* القائمة الجانبية الرأسية */
 aside{width:var(--side);background:var(--navy);color:#fff;display:flex;flex-direction:column;position:fixed;top:0;bottom:0;right:0;z-index:40;transition:.25s;box-shadow:-2px 0 10px #0002}
 .brand{padding:14px 16px;font-size:17px;font-weight:bold;border-bottom:1px solid #ffffff1a;display:flex;align-items:center;justify-content:space-between}
 nav{flex:1;overflow-y:auto;padding:8px 0;display:flex;flex-direction:column;gap:2px}
@@ -21,9 +20,8 @@ select,input,textarea{font:inherit;font-size:15px;padding:6px 9px;border:1px sol
 textarea{width:100%;min-height:68px}
 main{max-width:1200px;width:100%;margin:0 auto;padding:14px}
 h2{margin:6px 0 12px;font-size:18px}.row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px;align-items:center}
-/* الكروت والمؤشرات والرسوم البيانية */
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:10px;margin-bottom:14px}
-.tile{background:var(--card);border-radius:12px;padding:12px;border:1px solid var(--line);transition:.15s;position:relative}
+.tile{background:var(--card);border-radius:12px;padding:12px;border:1px solid var(--line);transition:.15s}
 .tile.clk{cursor:pointer}.tile.clk:hover{border-color:var(--orange);transform:translateY(-2px);box-shadow:0 4px 12px #0001}
 .tile b{display:block;font-size:23px;margin-top:2px}.tile small{color:var(--mut);font-size:12px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px;margin-bottom:10px}
@@ -34,24 +32,21 @@ h2{margin:6px 0 12px;font-size:18px}.row{display:flex;gap:10px;flex-wrap:wrap;ma
 .btn{border:0;border-radius:9px;padding:7px 13px;font:inherit;cursor:pointer;background:#e4ebf2;color:var(--navy)}.btn.p{background:var(--green);color:#fff}.btn.o{background:var(--orange);color:#fff}.btn.d{background:#fde4e4;color:var(--red)}.btn.s{padding:4px 9px;font-size:12.5px}
 table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden;font-size:13px}th,td{padding:7px;border-bottom:1px solid var(--line);text-align:start}th{background:#eef2f7}tr.k{cursor:pointer}tr.k:hover{background:#f6faf7}
 .wrap{overflow-x:auto}.empty{padding:24px;text-align:center;color:var(--mut)}
-/* رسوم بيانية CSS */
 .charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;margin-bottom:14px}
 .cbox{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}
 .cbox h3{margin:0 0 10px;font-size:15px;color:var(--navy)}
 .bbar{display:flex;align-items:center;gap:8px;margin-bottom:8px;cursor:pointer;padding:3px;border-radius:6px}.bbar:hover{background:#f4f8fb}
-.bbar span{width:110px;font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.btrack{flex:1;background:#eef2f7;height:16px;border-radius:8px;overflow:hidden;position:relative}
-.bfill{height:100%;border-radius:8px;transition:.4s}.bval{width:45px;text-align:left;font-weight:bold;font-size:12.5px}
+.bbar span{width:115px;font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.btrack{flex:1;background:#eef2f7;height:16px;border-radius:8px;overflow:hidden}
+.bfill{height:100%;border-radius:8px;transition:.4s}.bval{width:48px;text-align:left;font-weight:bold;font-size:12.5px}
 .donut-wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .donut{width:120px;height:120px;border-radius:50%;position:relative;flex:none}
 .donut::after{content:'';position:absolute;inset:24px;background:#fff;border-radius:50%}
 .leg{display:grid;gap:6px;font-size:12.5px}.leg div{display:flex;align-items:center;gap:6px;cursor:pointer}.leg i{width:12px;height:12px;border-radius:3px;display:inline-block}
-/* خريطة العنابر المرقمة */
 .fmap{display:grid;grid-template-columns:repeat(auto-fill,minmax(105px,1fr));gap:8px;margin-top:10px}
 .fcell{border:2px solid var(--line);border-radius:10px;padding:10px 6px;text-align:center;cursor:pointer;background:#fff;transition:.15s}
 .fcell:hover{transform:scale(1.03)}.fcell.ok{border-color:var(--green);background:#f0faf4}.fcell.warn{border-color:var(--orange);background:#fff9f0}.fcell.bad{border-color:var(--red);background:#fff2f2}
 .fcell b{display:block;font-size:15px}.fcell small{font-size:11px;color:var(--mut)}
-/* النوافذ والنماذج */
 #modal{position:fixed;inset:0;background:#0007;display:none;align-items:flex-start;justify-content:center;overflow:auto;z-index:60;padding:20px 10px}
 #modal .box{background:#fff;border-radius:14px;max-width:680px;width:100%;padding:16px}#modal.on{display:flex}
 .banner{background:#fff3e0;border:1px dashed var(--orange);border-radius:10px;padding:8px 10px;margin-bottom:10px;font-size:13px}
@@ -80,13 +75,14 @@ const td=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+
 const nowTime=()=>{const d=new Date();return String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');};
 const togSide=()=>{$('side').classList.toggle('open');$('ov').classList.toggle('open');};
 
-/* الثوابت والتصنيفات المحدثة */
 const SECT={fattening:'تسمين',breeders:'الأمهات تربية',breedprod:'الأمهات إنتاج',hatchery:'معمل تفريخ'};
 const COND={ok:'سليمة',maint:'صيانة',bad:'تالفة',stop:'متوقفة'},COND_E={ok:'سليمة',maint:'صيانة',bad:'تالفة'};
 const EXTK={abc:'بودرة',co2:'ثاني أكسيد الكربون',foam:'فوم',water:'ماء',oth:'أخرى'};
-const EXTLIFE={abc:10,foam:10,water:10,co2:20,oth:10}; // العمر الافتراضي بالسنوات حسب النوع
+const EXTLIFE={abc:10,foam:10,water:10,co2:20,oth:10};
 const EXT_CHK=[['press','مؤشر الضغط'],['pin','التيلة والختم'],['hose','الخرطوم والقاذف'],['body','سلامة الجسم'],['mount','التعليق واللوحة']];
 const FIRE={tank:'خزان المياه',pj:'طلمبة جوكي',pe:'طلمبة كهرباء',pd:'طلمبة ديزل',box:'صندوق حريق',hose:'خرطوم حريق',nozzle:'قاذف مياه (باشبوري)',hyd:'عسكري حريق'};
+const NOTE={nc:'عدم مطابقة',unsafe:'حالة / تصرف غير آمن',fire:'حريق ومعدات',bio:'أمن حيوي ونظافة',env:'بيئة',good:'ملاحظة إيجابية',oth:'أخرى'};
+const PERM={hot:'أعمال ساخنة',height:'أعمال على ارتفاع',elec:'أعمال كهرباء',conf:'أماكن مغلقة (صوامع/خزانات)',dig:'حفر',oth:'أخرى'};
 /* ---------- التخزين المحلي ---------- */
 const idb=()=>new Promise((res,rej)=>{const r=indexedDB.open('hse_simple',1);r.onupgradeneeded=()=>r.result.createObjectStore('k');r.onsuccess=()=>res(r.result);r.onerror=rej;});
 async function kvGet(k){try{const d=await idb();return await new Promise(r=>{const q=d.transaction('k').objectStore('k').get(k);q.onsuccess=()=>r(q.result);q.onerror=()=>r();});}catch(e){try{return JSON.parse(localStorage.getItem('kv_'+k));}catch(e2){return null;}}}
@@ -102,7 +98,7 @@ function addSite(p){
  if(!v||!v.trim())return;const s=v.trim();
  DB.sites=[...new Set([...getSites(),s])];persist();
  if(p==='b'){LOC.site=s;localStorage.setItem('loc',JSON.stringify(LOC));render(true);}
- else{const el=$(p+'_site');if(el){el.innerHTML=siteOpts(s,p==='b');el.value=s;}}
+ else{const el=$(p+'_site');if(el){el.innerHTML=siteOpts(s,false);el.value=s;}}
  toast('تمت إضافة الموقع: '+s);
 }
 const siteOpts=(cur,bar)=>`<option value="">${bar?'كل المواقع (الكل)':'اختر الموقع *'}</option>${getSites().map(s=>`<option value="${esc(s)}" ${s===cur?'selected':''}>${esc(s)}</option>`).join('')}`;
@@ -311,7 +307,6 @@ function pageHome(){
   </div>`;
  }
 
- /* الرسوم البيانية التفاعلية (نسبة الخطورة، معايير الأداء، وتكرار الصيانات) */
  const totRisk=(s.riskCrit+s.riskMed+s.riskLow)||1;
  const pCrit=Math.round(s.riskCrit/totRisk*100),pMed=Math.round(s.riskMed/totRisk*100),pLow=Math.round(s.riskLow/totRisk*100);
  const kpiExt=s.ext.n?Math.round(s.ext.ok/s.ext.n*100):100;
@@ -319,7 +314,6 @@ function pageHome(){
  const allNotes=items('note').filter(x=>x.kind!=='good');
  const kpiNc=allNotes.length?Math.round(allNotes.filter(x=>x.status==='closed').length/allNotes.length*100):100;
 
- // تجميع تكرار الصيانات
  const mMap={};
  items('maint').forEach(m=>{const k=m.asset_name||'غير محدد';mMap[k]=(mMap[k]||0)+1;});
  const mTop=Object.entries(mMap).sort((a,b)=>b[1]-a[1]).slice(0,5);
@@ -353,3 +347,6 @@ function pageHome(){
  ${fl.map(f=>{const st=stats({site:f.site,st:f.st,fm:f.fm,hs:''});return `<tr class="k" onclick="setLoc('${esc(f.site)}','${f.st}','${f.fm}')"><td>${esc(f.site)}</td><td>${SECT[f.st]}</td><td><b>${fmName(f.fm)}</b></td><td>${OPS[st.ops]||'—'}${st.cycle?' · د:'+esc(st.cycle):''}</td><td>${tri(st.ext)}${st.stdExt?' / <b>'+st.stdExt+'</b>':''}</td><td>${tri(st.fire)}</td><td style="color:${st.nc?'var(--red)':'inherit'}">${st.nc}</td><td>${st.last||'<span style="color:var(--red)">لا مرور</span>'}</td></tr>`;}).join('')||'<tr><td colspan="8" class="empty">لا توجد بيانات بعد</td></tr>'}</table></div>`;
  return h;
 }
+function setLoc(site,st,fm){LOC={site,st,fm,hs:''};localStorage.setItem('loc',JSON.stringify(LOC));render(true);}
+
+/* ---------- خريطة المزرعة التفاعلية المرقمة ---------- */
